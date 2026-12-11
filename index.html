@@ -2,488 +2,3142 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#14061f">
-<title>Для Дашеньки/кошечки/принцессы/звёздочки 🤍</title>
-<meta property="og:title" content="Для Дашеньки/кошечки/принцессы/звёздочки 🤍">
-<meta property="og:description" content="Наши 5 месяцев. Тапай по экрану)">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤍</text></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#03050c">
+<title>Для Дашеньки · наши 6 месяцев ✦</title>
+<meta property="og:title" content="Для моей звёздочки · 6 месяцев ✦">
+<meta property="og:description" content="Шесть звёзд и один рассвет. Только для тебя.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#fff;--soft:rgba(255,255,255,.72)}
-*{box-sizing:border-box}
-html,body{margin:0;height:100%;background:#0c0512;color:var(--ink);overflow:hidden;
-  font-family:'Manrope',system-ui,sans-serif;-webkit-tap-highlight-color:transparent;
-  user-select:none;-webkit-user-select:none;touch-action:manipulation}
-.stage{position:fixed;inset:0;max-width:520px;margin:0 auto;overflow:hidden;background:#0c0512}
-.slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;
-  padding:calc(64px + env(safe-area-inset-top)) 26px calc(48px + env(safe-area-inset-bottom));
-  background:var(--bg);opacity:0;visibility:hidden;transition:opacity .55s,visibility .55s;overflow:hidden}
-.slide.on{opacity:1;visibility:visible}
-.slide::before,.slide::after{content:'';position:absolute;width:110vmax;height:110vmax;border-radius:50%;
-  pointer-events:none;z-index:0;animation:drift 16s ease-in-out infinite alternate}
-.slide::before{left:-55vmax;top:-60vmax;background:radial-gradient(circle,var(--c1) 0,transparent 62%);opacity:.55}
-.slide::after{right:-60vmax;bottom:-65vmax;background:radial-gradient(circle,var(--c2) 0,transparent 62%);opacity:.5;animation-duration:20s}
-.slide:not(.on)::before,.slide:not(.on)::after{animation-play-state:paused}
-@keyframes drift{to{transform:translate(12vmax,10vmax) scale(1.15)}}
-.slide>*{position:relative;z-index:1}
+:root {
+  --ink: #faf5eb;
+  --muted: rgba(250, 245, 235, 0.72);
+  --dim: rgba(250, 245, 235, 0.42);
+  --gold: #ffd9a0;
+  --amber: #ffb870;
+  --rose: #f3b0b8;
+  --glass: rgba(7, 10, 20, 0.78);
+  --glass-edge: rgba(255, 236, 206, 0.17);
+  --card-inner: rgba(255, 244, 224, 0.055);
+  --card-border: rgba(255, 236, 206, 0.13);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
 
-.a{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
-.slide.on .a{opacity:1;transform:none;transition-delay:calc(var(--i,0) * .22s + .15s)}
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
 
-.kicker{font-family:'Unbounded';font-weight:500;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin:0 0 14px}
-h1,h2{font-family:'Unbounded';font-weight:900;margin:0 0 14px;line-height:1.05;letter-spacing:-.02em}
-h1{font-size:clamp(40px,12vw,62px)}
-h2{font-size:clamp(28px,8.4vw,42px)}
-p{font-size:clamp(17px,4.6vw,20px);line-height:1.45;margin:0 0 12px;color:var(--soft)}
-p b{color:#fff}
-.big{font-family:'Unbounded';font-weight:900;font-size:clamp(64px,21vw,120px);line-height:.95;letter-spacing:-.04em;margin:4px 0 6px}
-.mid{font-family:'Unbounded';font-weight:700;font-size:clamp(22px,6.6vw,32px);line-height:1.15;margin:0 0 10px;font-variant-numeric:tabular-nums}
-.tnum{font-variant-numeric:tabular-nums}
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #03050c;
+  color: var(--ink);
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
 
-.bars{position:fixed;left:0;right:0;max-width:520px;margin:0 auto;top:calc(10px + env(safe-area-inset-top));
-  padding:0 10px;display:flex;gap:3px;z-index:20;pointer-events:none}
-.bar{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.28);overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:#fff;transition:width .35s}
-.bar.done i,.bar.cur i{width:100%}
-.hint{position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));text-align:center;z-index:20;
-  font-size:13px;color:rgba(255,255,255,.6);letter-spacing:.06em;pointer-events:none;transition:opacity .4s;animation:pulse 1.8s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.35}}
+#gl {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+#gl.dragging { cursor: grabbing; }
+#gl.pointer { cursor: pointer; }
 
-.chat{background:rgba(0,0,0,.25);border-radius:22px;padding:16px;margin:14px 0 18px;backdrop-filter:blur(6px)}
-.chat .who{font-size:13px;color:var(--soft);margin:0 0 8px;font-weight:700}
-.bubble{display:block;width:fit-content;background:#fff;color:#1b0b24;font-weight:700;font-size:20px;padding:12px 16px 12px 16px;
-  border-radius:20px 20px 20px 6px;opacity:0;transform:scale(.6);transform-origin:left bottom}
-.bubble .t{font-size:11px;color:#8a7a90;margin-left:10px;font-weight:500}
-.typing{display:flex;width:fit-content;overflow:hidden;gap:5px;background:rgba(255,255,255,.9);padding:14px 16px;border-radius:20px 20px 20px 6px}
-.typing span{width:8px;height:8px;border-radius:50%;background:#8a7a90;animation:dot 1s infinite}
-.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
-@keyframes dot{50%{transform:translateY(-5px);opacity:.4}}
-.slide.on .typing{animation:gone 0s 2.2s forwards}
-.slide.on .bubble{animation:pop .45s 2.2s cubic-bezier(.3,1.6,.5,1) forwards}
-@keyframes gone{to{height:0;padding:0;opacity:0}}
-@keyframes pop{to{opacity:1;transform:none}}
-.quote{font-family:'Unbounded';font-weight:700;font-size:clamp(19px,5.4vw,24px);color:#fff;line-height:1.3}
-.sign{display:block;font-family:'Manrope';font-weight:500;font-size:15px;color:var(--soft);margin-top:8px}
+.labels-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  overflow: hidden;
+}
 
-.tt{flex:none;border-radius:22px;overflow:hidden;background:#000;margin:12px 0 16px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
-.tt .vid{height:min(28vh,240px);display:flex;align-items:center;justify-content:center;padding:20px;text-align:center;
-  background:linear-gradient(160deg,#25f4ee33,#fe2c5533),#111}
-.tt .vid span{background:#fff;color:#111;font-weight:800;font-size:19px;padding:6px 10px;border-radius:6px;line-height:1.5;
-  box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.tt .cap{padding:12px 16px 16px;font-size:15px;color:#ddd}
-.tt .cap small{display:block;color:#888;font-size:12px;margin-bottom:4px}
+.star-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate3d(-999px, -999px, 0);
+  opacity: 0;
+  transition: opacity 0.45s var(--ease-soft);
+  will-change: transform, opacity;
+}
+.star-label.visible { opacity: 1; }
+.star-label.dimmed { opacity: 0.08; }
 
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
-.cell{background:rgba(0,0,0,.22);border-radius:20px;padding:18px 16px}
-.cell .n{font-family:'Unbounded';font-weight:900;font-size:clamp(30px,9vw,42px);line-height:1}
-.cell .l{font-size:14px;color:var(--soft);margin-top:6px}
+.star-label .date {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: rgba(250, 245, 235, 0.86);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(5, 8, 18, 0.48);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.95);
+  white-space: nowrap;
+  transition: color 0.45s ease, background 0.45s ease;
+}
+.star-label.lit .date {
+  color: #ffe4b8;
+  background: rgba(8, 10, 22, 0.64);
+}
 
-.top{list-style:none;padding:0;margin:8px 0 0}
-.top li{display:flex;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14)}
-.top .num{font-family:'Unbounded';font-weight:900;font-size:34px;width:34px;flex:none}
-.top .tx{font-weight:800;font-size:19px}
-.top .tx small{display:block;font-weight:500;font-size:14px;color:var(--soft);margin-top:3px}
+.hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 15;
+  padding: calc(16px + env(safe-area-inset-top)) 18px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+}
+.hud.show { opacity: 1; transform: translateY(0); }
+.hud.modal-hide { opacity: 0; pointer-events: none; }
 
-.meter{margin:12px 0}
-.meter .lab{display:flex;justify-content:space-between;font-weight:700;font-size:16px;margin-bottom:6px}
-.meter .track{height:12px;border-radius:12px;background:rgba(255,255,255,.18);overflow:hidden}
-.meter .fill{height:100%;width:0;border-radius:12px;background:#fff;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
-.slide.on .meter .fill{width:100%;transition-delay:calc(var(--i,0) * .22s + .4s)}
+.hud-left { display: flex; flex-direction: column; gap: 5px; }
 
-.vinyl{width:min(56vw,240px);aspect-ratio:1;border-radius:50%;margin:6px auto 22px;
-  background:radial-gradient(circle,#ff6aa8 0 17%,#1a0f1f 17.5% 19%,#111 19.5%),repeating-radial-gradient(circle,#191919 0 2px,#0b0b0b 2px 4px);
-  box-shadow:0 20px 60px rgba(0,0,0,.5);animation:spin 5s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.btn{display:inline-flex;align-items:center;gap:10px;background:#1ed760;color:#06140b;font-weight:800;font-size:16px;
-  padding:14px 22px;border-radius:999px;text-decoration:none;border:0;font-family:inherit;cursor:pointer}
-.btn.w{background:#fff;color:#2a0b2e}
+.timer-main {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9);
+}
 
-.two{display:grid;gap:12px;margin:10px 0 14px}
-.mode{border-radius:20px;padding:16px 18px;display:flex;gap:14px;align-items:center}
-.mode .e{font-size:40px;flex:none}
-.mode b{display:block;font-size:17px;margin-bottom:2px}
-.mode span{font-size:15px;color:var(--soft)}
-.mode.cute{background:rgba(255,255,255,.92);color:#3a0f3a}
-.mode.cute span{color:#7a4a7a}
-.mode.grim{background:rgba(0,0,0,.35)}
+.year-track {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--muted);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.9);
+}
 
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 14px;font-weight:700;font-size:16px}
+.year-bar {
+  width: 72px;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(250, 245, 235, 0.18);
+  overflow: hidden;
+}
+.year-bar i {
+  display: block;
+  height: 100%;
+  width: 50%;
+  background: linear-gradient(90deg, var(--gold), var(--rose));
+}
 
-.cloud{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-top:8px}
-.cloud span{font-family:'Unbounded';font-weight:700;line-height:1.15}
+.hud-right { display: flex; align-items: center; gap: 8px; pointer-events: auto; }
 
-.lv{font-family:'Unbounded';font-weight:900;font-size:clamp(46px,14vw,74px);margin:6px 0 16px;letter-spacing:-.02em}
-.lv s{text-decoration-thickness:5px;opacity:.55}
-.lv em{font-style:normal;color:#ffe066}
+.star-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(6, 9, 18, 0.56);
+  border: 1px solid rgba(255, 236, 206, 0.14);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
 
-.angry{font-size:84px;display:inline-block}
-.slide.on .angry{animation:stomp .35s 1s 6 ease-in-out}
-@keyframes stomp{25%{transform:translate(-5px,3px) rotate(-6deg)}75%{transform:translate(5px,3px) rotate(6deg)}}
-.uti{display:inline-block;background:#fff;color:#2a0b2e;font-weight:800;font-size:22px;padding:10px 16px;border-radius:20px 20px 6px 20px;margin:4px 0 14px;align-self:flex-end}
+.star-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(250, 245, 235, 0.25);
+  transition: transform 0.5s var(--ease-out), background 0.5s ease, box-shadow 0.5s ease;
+}
+.star-dot.lit {
+  background: var(--gold);
+  box-shadow: 0 0 9px rgba(255, 210, 140, 0.95);
+  transform: scale(1.25);
+}
 
-.greenwash{position:absolute;inset:0;z-index:0;background:linear-gradient(160deg,#0e5c2f,#1f9c55);transition:opacity 2s 2.6s}
-.slide.on .greenwash{opacity:0}
-.swatch{display:inline-block;width:.9em;height:.9em;border-radius:50%;vertical-align:-.12em;background:#2ecc71;margin-left:6px}
+.icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 236, 206, 0.16);
+  background: rgba(6, 9, 18, 0.56);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: border-color 0.3s, background 0.3s, transform 0.25s var(--ease-out);
+}
+.icon-btn:hover { border-color: rgba(255, 217, 160, 0.45); background: rgba(255, 217, 160, 0.14); }
+.icon-btn:active { transform: scale(0.9); }
+.icon-btn svg { width: 15px; height: 15px; }
 
-.todo{list-style:none;padding:0;margin:6px 0 0}
-.todo li{display:flex;align-items:center;gap:14px;font-size:19px;font-weight:700;padding:11px 0}
-.todo .box{width:28px;height:28px;border-radius:8px;border:2px solid rgba(255,255,255,.7);flex:none;display:grid;place-items:center;font-size:16px}
-.todo .ok .box{background:#fff;color:#2a0b2e;border-color:#fff}
-.todo small{display:block;font-weight:500;font-size:13px;color:var(--soft)}
+.loop-pill {
+  position: fixed;
+  top: calc(58px + env(safe-area-inset-top));
+  right: 18px;
+  z-index: 32;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 217, 160, 0.34);
+  background: rgba(8, 11, 22, 0.72);
+  color: var(--gold);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+  opacity: 0;
+  transform: translate3d(0, -6px, 0) scale(0.94);
+  pointer-events: none;
+  transition: opacity 0.35s var(--ease-out), transform 0.35s var(--ease-out), border-color 0.2s, background 0.2s;
+}
+.loop-pill.show {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  pointer-events: auto;
+}
+.loop-pill:hover { border-color: var(--gold); background: rgba(20, 18, 32, 0.85); }
+.loop-pill:active { transform: scale(0.94); }
+.loop-pill .mini-eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 11px; }
+.loop-pill .mini-eq i { width: 2px; height: 4px; border-radius: 2px; background: var(--gold); animation: eq-sm 0.8s ease-in-out infinite alternate; }
+.loop-pill .mini-eq i:nth-child(2) { animation-delay: 0.16s; animation-duration: 0.64s; }
+.loop-pill .mini-eq i:nth-child(3) { animation-delay: 0.32s; animation-duration: 0.92s; }
+@keyframes eq-sm { from { height: 3px; } to { height: 11px; } }
 
-.letter{font-size:clamp(16px,4.4vw,19px);line-height:1.55;color:#fff;font-weight:500}
-.letter p{color:#fff;font-size:inherit;margin:0 0 10px}
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 28px;
+  background: radial-gradient(circle at 50% 48%, rgba(6, 9, 20, 0.22), rgba(3, 5, 12, 0.78) 76%);
+  transition: opacity 0.85s var(--ease-out), visibility 0.85s, transform 0.85s var(--ease-out);
+}
+.intro.gone {
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(1.03);
+  pointer-events: none;
+}
+.intro > * {
+  opacity: 0;
+  transform: translateY(14px);
+  animation: intro-rise 0.9s var(--ease-out) forwards;
+}
+.intro .intro-date { animation-delay: 0.1s; }
+.intro h1 { animation-delay: 0.24s; }
+.intro p { animation-delay: 0.38s; }
+.intro .cta-btn { animation-delay: 0.52s; }
+@keyframes intro-rise { to { opacity: 1; transform: translateY(0); } }
 
-.heart{position:fixed;z-index:30;pointer-events:none;font-size:26px;animation:fly 1.3s ease-out forwards}
-@keyframes fly{to{transform:translate(var(--dx),-140px) scale(1.4);opacity:0}}
-@media (prefers-reduced-motion:reduce){.slide::before,.slide::after,.vinyl{animation:none}}
+.intro-date {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--gold);
+  letter-spacing: 0.12em;
+  margin-bottom: 14px;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9);
+}
+
+.intro h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(40px, 11vw, 66px);
+  line-height: 1.02;
+  margin: 0 0 16px;
+  letter-spacing: -0.01em;
+  text-shadow: 0 6px 32px rgba(0, 0, 0, 0.75);
+}
+.intro h1 em { font-style: italic; color: var(--gold); }
+
+.intro p {
+  max-width: 330px;
+  font-size: 15px;
+  line-height: 1.62;
+  color: rgba(250, 245, 235, 0.78);
+  margin: 0 0 30px;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.88);
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 217, 160, 0.48);
+  background: rgba(12, 16, 30, 0.54);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.45);
+  transition: background 0.3s, border-color 0.3s, transform 0.25s var(--ease-out), box-shadow 0.3s;
+}
+.cta-btn:hover { background: rgba(255, 217, 160, 0.18); border-color: var(--gold); box-shadow: 0 0 32px rgba(255, 200, 130, 0.24); }
+.cta-btn:active { transform: scale(0.95); }
+
+.sky-hint {
+  position: fixed;
+  left: 50%;
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  transform: translate3d(-50%, 0, 0);
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: calc(100% - 36px);
+  max-width: 360px;
+  text-align: center;
+  pointer-events: none;
+  transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+}
+.sky-hint.hidden { opacity: 0; transform: translate3d(-50%, 16px, 0); }
+
+.sky-hint span {
+  font-size: 12px;
+  color: rgba(250, 245, 235, 0.88);
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(6, 9, 18, 0.54);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.85);
+}
+
+.dawn-trigger {
+  pointer-events: auto;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 217, 160, 0.62);
+  background: rgba(14, 11, 22, 0.68);
+  color: #fff6e6;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.45), 0 0 24px rgba(255, 190, 120, 0.24);
+  transition: transform 0.25s var(--ease-out), box-shadow 0.3s, border-color 0.3s, background 0.3s;
+  animation: dawn-pulse 2.8s ease-in-out infinite;
+}
+.dawn-trigger.show { display: inline-flex; }
+.dawn-trigger:hover { background: rgba(28, 19, 32, 0.82); }
+.dawn-trigger:active { transform: scale(0.95); }
+@keyframes dawn-pulse {
+  50% { box-shadow: 0 10px 38px rgba(0, 0, 0, 0.5), 0 0 36px rgba(255, 206, 138, 0.45); border-color: var(--gold); }
+}
+
+.sheet-wrap {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  padding: 0 12px calc(14px + env(safe-area-inset-bottom));
+  pointer-events: none;
+}
+
+.sheet {
+  width: 100%;
+  max-width: 448px;
+  max-height: min(67dvh, 525px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 217, 160, 0.24) transparent;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  border-radius: 26px;
+  padding: 18px 20px 18px;
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 245, 225, 0.08);
+  transform: translate3d(0, 118%, 0) scale(0.97);
+  opacity: 0;
+  transition: transform 0.65s var(--ease-out), opacity 0.42s ease;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+.sheet.open { transform: translate3d(0, 0, 0) scale(1); opacity: 1; pointer-events: auto; }
+.sheet::-webkit-scrollbar { width: 4px; }
+.sheet::-webkit-scrollbar-thumb { background: rgba(255, 217, 160, 0.22); border-radius: 4px; }
+
+.sheet-inner { transition: opacity 0.22s ease, transform 0.3s var(--ease-out); }
+.sheet-inner.swapping { opacity: 0; transform: translateY(8px); }
+
+.sheet-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.sheet-meta {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.03em;
+}
+
+.sheet-close {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(250, 245, 235, 0.09);
+  color: var(--muted);
+  font-size: 16px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+.sheet-close:hover { background: rgba(250, 245, 235, 0.16); color: var(--ink); }
+.sheet-close:active { transform: scale(0.9); }
+
+.sheet h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(27px, 7.2vw, 34px);
+  line-height: 1.06;
+  margin: 0 0 9px;
+  color: var(--ink);
+}
+
+.sheet-body {
+  font-size: 14px;
+  line-height: 1.56;
+  color: rgba(250, 245, 235, 0.84);
+  margin: 0 0 13px;
+}
+.sheet-body b { color: var(--ink); font-weight: 600; }
+
+.sheet-widget { margin: 0 0 14px; }
+
+.pads-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.pad-btn {
+  padding: 12px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--card-border);
+  background: linear-gradient(145deg, rgba(255, 240, 214, 0.06), rgba(110, 125, 210, 0.06));
+  color: var(--ink);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.16s var(--ease-out), border-color 0.25s, background 0.25s, box-shadow 0.3s;
+}
+.pad-btn b { display: block; font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+.pad-btn span { display: block; font-size: 11px; color: var(--muted); }
+.pad-btn:active, .pad-btn.hit {
+  transform: scale(0.96);
+  border-color: rgba(255, 217, 160, 0.65);
+  background: linear-gradient(145deg, rgba(255, 217, 160, 0.22), rgba(243, 176, 184, 0.14));
+  box-shadow: 0 0 22px rgba(255, 206, 138, 0.24);
+}
+
+.vibe-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 14px;
+  background: var(--card-inner);
+  border: 1px solid var(--card-border);
+}
+.vibe-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 0;
+  color: var(--gold);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+.eq-bars { display: flex; align-items: flex-end; gap: 3px; height: 16px; }
+.eq-bars i { width: 3px; height: 4px; border-radius: 3px; background: var(--gold); opacity: 0.4; }
+.vibe-bar.playing .eq-bars i { opacity: 0.95; animation: eq 0.85s ease-in-out infinite alternate; }
+.vibe-bar.playing .eq-bars i:nth-child(2) { animation-delay: 0.18s; animation-duration: 0.7s; }
+.vibe-bar.playing .eq-bars i:nth-child(3) { animation-delay: 0.34s; animation-duration: 1.0s; }
+.vibe-bar.playing .eq-bars i:nth-child(4) { animation-delay: 0.1s; animation-duration: 0.76s; }
+@keyframes eq { from { height: 4px; } to { height: 16px; } }
+
+.pulse-box {
+  padding: 12px 14px;
+  border-radius: 18px;
+  background: var(--card-inner);
+  border: 1px solid var(--card-border);
+}
+.pulse-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+.pulse-bpm {
+  font-size: 19px;
+  font-weight: 700;
+  color: #ff9cb0;
+  font-variant-numeric: tabular-nums;
+}
+.pulse-bpm small { font-size: 11px; font-weight: 500; color: var(--muted); margin-left: 3px; }
+.pulse-status { font-size: 11.5px; color: var(--gold); text-align: right; }
+
+#ecgCanvas {
+  width: 100%;
+  height: 54px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.nick-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.nick-chip {
+  flex: 1 1 calc(50% - 6px);
+  padding: 9px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(243, 176, 184, 0.3);
+  background: rgba(243, 176, 184, 0.09);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.14s, background 0.2s, border-color 0.2s;
+}
+.nick-chip:active {
+  transform: scale(0.95);
+  background: rgba(243, 176, 184, 0.24);
+  border-color: var(--rose);
+}
+
+.slot-box {
+  padding: 12px 12px 13px;
+  border-radius: 18px;
+  background: linear-gradient(160deg, rgba(255, 217, 160, 0.09), rgba(14, 18, 34, 0.6));
+  border: 1px solid rgba(255, 217, 160, 0.26);
+  transition: box-shadow 0.45s ease, border-color 0.45s ease;
+}
+.slot-box.jackpot {
+  border-color: rgba(255, 217, 160, 0.78);
+  box-shadow: 0 0 28px rgba(255, 206, 138, 0.26), inset 0 0 18px rgba(255, 217, 160, 0.12);
+}
+
+.reels {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.reel {
+  position: relative;
+  height: 46px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: rgba(5, 8, 18, 0.82);
+  border: 1px solid rgba(255, 236, 206, 0.15);
+}
+.reel::before, .reel::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  height: 10px;
+  z-index: 2;
+  pointer-events: none;
+}
+.reel::before { top: 0; background: linear-gradient(to bottom, rgba(5, 8, 18, 0.85), transparent); }
+.reel::after { bottom: 0; background: linear-gradient(to top, rgba(5, 8, 18, 0.85), transparent); }
+
+.reel-strip {
+  will-change: transform;
+}
+.reel-item {
+  height: 46px;
+  display: grid;
+  place-items: center;
+  padding: 0 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff6e6;
+  text-align: center;
+  line-height: 1.1;
+}
+.slot-box.jackpot .reel {
+  border-color: rgba(255, 217, 160, 0.55);
+}
+.slot-box.jackpot .reel-item {
+  color: var(--gold);
+  text-shadow: 0 0 12px rgba(255, 206, 138, 0.55);
+}
+
+.slot-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.slot-msg {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.3;
+  flex: 1;
+}
+.slot-box.jackpot .slot-msg { color: var(--gold); font-weight: 600; }
+
+.spin-btn {
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 217, 160, 0.55);
+  background: rgba(255, 217, 160, 0.18);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  flex: none;
+  transition: transform 0.15s, background 0.2s, opacity 0.2s;
+}
+.spin-btn:active { transform: scale(0.94); }
+.spin-btn:disabled { opacity: 0.45; cursor: default; }
+
+.scratch-wrap {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 217, 160, 0.28);
+  background: linear-gradient(145deg, rgba(255, 217, 160, 0.11), rgba(243, 176, 184, 0.08));
+  min-height: 138px;
+}
+.scratch-secret {
+  padding: 15px 16px;
+  font-size: 13.5px;
+  line-height: 1.54;
+  color: #fff6e6;
+}
+.scratch-secret b { color: var(--gold); }
+#scratchCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: crosshair;
+  transition: opacity 0.7s ease;
+}
+#scratchCanvas.cleared { opacity: 0; pointer-events: none; }
+
+.scratch-bar {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.scratch-bar button {
+  background: none;
+  border: 0;
+  color: var(--gold);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 2px 0;
+}
+
+.wish-box {
+  padding: 13px 14px;
+  border-radius: 18px;
+  background: var(--card-inner);
+  border: 1px solid var(--card-border);
+  text-align: center;
+}
+.year-cd {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 3px;
+}
+.year-cd-sub {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.wish-btn {
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 217, 160, 0.46);
+  background: linear-gradient(135deg, rgba(255, 217, 160, 0.18), rgba(243, 176, 184, 0.14));
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.25s;
+}
+.wish-btn:active { transform: scale(0.96); }
+.wish-note {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--gold);
+  min-height: 17px;
+}
+
+.cat-stage {
+  position: relative;
+  padding: 12px 14px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(255, 224, 178, 0.09), rgba(255, 180, 195, 0.06));
+  border: 1px solid rgba(255, 217, 160, 0.24);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+.cat-stage:hover { border-color: rgba(255, 217, 160, 0.48); }
+.cat-avatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 20px;
+  flex: none;
+  background: radial-gradient(circle at 50% 48%, rgba(255, 224, 170, 0.28), rgba(14, 18, 34, 0.72) 72%);
+  border: 1px solid rgba(255, 217, 160, 0.34);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 4px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.42), inset 0 0 18px rgba(255, 217, 160, 0.14);
+  transition: transform 0.24s var(--ease-out), box-shadow 0.24s ease, border-color 0.24s ease;
+}
+.cat-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
+  pointer-events: none;
+}
+.cat-stage.purr .cat-avatar {
+  transform: scale(1.09) rotate(-3deg);
+  border-color: rgba(255, 217, 160, 0.75);
+  box-shadow: 0 0 24px rgba(255, 210, 140, 0.35), inset 0 0 22px rgba(255, 217, 160, 0.24);
+}
+.cat-info { flex: 1; min-width: 0; }
+.cat-info b { display: block; font-size: 14px; color: var(--ink); margin-bottom: 3px; }
+.cat-info span { display: block; font-size: 12px; line-height: 1.4; color: var(--muted); }
+.cat-mood { margin-top: 5px; font-size: 11.5px; color: var(--gold); font-weight: 600; }
+
+.float-fx {
+  position: fixed;
+  z-index: 40;
+  pointer-events: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffe8c2;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+  animation: float-up 1.25s var(--ease-out) forwards;
+}
+@keyframes float-up {
+  0% { opacity: 0; transform: translate(-50%, 0) scale(0.8); }
+  18% { opacity: 1; }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--dx, 0px)), -86px) scale(1.1); }
+}
+
+.sheet-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.link-soft {
+  background: none;
+  border: 0;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 4px;
+  transition: color 0.2s;
+}
+.link-soft:hover { color: var(--ink); }
+
+.next-btn {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 217, 160, 0.44);
+  background: rgba(255, 217, 160, 0.15);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s, border-color 0.25s, transform 0.2s var(--ease-out);
+}
+.next-btn:hover { background: rgba(255, 217, 160, 0.25); border-color: var(--gold); }
+.next-btn:active { transform: scale(0.95); }
+
+.letter-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(22px + env(safe-area-inset-top)) 16px calc(22px + env(safe-area-inset-bottom));
+  background: rgba(8, 6, 14, 0.34);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 1s var(--ease-out), visibility 1s;
+}
+.letter-modal.open { opacity: 1; visibility: visible; pointer-events: auto; }
+
+.letter-card {
+  width: 100%;
+  max-width: 460px;
+  max-height: 100%;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 217, 160, 0.25) transparent;
+  touch-action: pan-y;
+  border-radius: 28px;
+  padding: 26px 22px 22px;
+  background: rgba(12, 9, 18, 0.82);
+  border: 1px solid rgba(255, 217, 160, 0.3);
+  backdrop-filter: blur(22px) saturate(135%);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255, 240, 210, 0.12);
+  transform: translateY(24px) scale(0.97);
+  transition: transform 0.9s var(--ease-out);
+}
+.letter-card::-webkit-scrollbar { width: 4px; }
+.letter-card::-webkit-scrollbar-track { background: transparent; }
+.letter-card::-webkit-scrollbar-thumb { background: rgba(255, 217, 160, 0.25); border-radius: 4px; }
+.letter-modal.open .letter-card { transform: translateY(0) scale(1); }
+
+.letter-tag { font-size: 12px; color: var(--gold); letter-spacing: 0.05em; margin-bottom: 10px; }
+
+.letter-card h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(32px, 8.5vw, 42px);
+  line-height: 1.05;
+  margin: 0 0 16px;
+}
+
+.letter-text p {
+  font-size: 15px;
+  line-height: 1.66;
+  color: rgba(250, 245, 235, 0.9);
+  margin: 0 0 12px;
+}
+
+.letter-sign {
+  margin-top: 16px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 22px;
+  color: var(--gold);
+}
+
+.letter-footer {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 236, 206, 0.14);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.archive-link {
+  font-size: 13px;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(250, 245, 235, 0.25);
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.archive-link:hover { color: var(--ink); border-color: var(--gold); }
 </style>
 </head>
 <body>
-<div class="bars" id="bars"></div>
-<div class="hint" id="hint">тапай по экрану →</div>
 
-<main class="stage" id="stage">
+<canvas id="gl"></canvas>
+<div class="labels-layer" id="labelsLayer"></div>
 
-<section class="slide" style="--bg:linear-gradient(165deg,#1d0730,#5d1250);--c1:#ff4fa3;--c2:#7b5cff">
-  <div class="kicker a" style="line-height:1.6">Для Дашеньки/кошечки/<br>принцессы/звёздочки 🤍</div>
-  <h1 class="a">Наши<br>5 месяцев</h1>
-  <p class="a">Wrapped-edition. Только для одной девочки на всей планете.</p>
-  <p class="a tnum" style="margin-top:22px">вместе уже <b data-live="short">…</b></p>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#24103d,#a1306d);--c1:#ff8fb8;--c2:#5b3bff">
-  <div class="kicker a">18 мая · 16:34</div>
-  <h2 class="a">Всё началось с дайвинчика</h2>
-  <p class="a">Ты понравилась мне с первого взгляда на анкету. А я понравился тебе)</p>
-  <div class="chat a">
-    <div class="who">кися</div>
-    <div class="typing"><span></span><span></span><span></span></div>
-    <div class="bubble">сапчик я с дв<span class="t">16:34</span></div>
+<header class="hud" id="hud">
+  <div class="hud-left">
+    <div class="timer-main" id="liveTimer">183 дня · 00:00:00</div>
+    <div class="year-track">
+      <div class="year-bar"><i id="yearFill"></i></div>
+      <span id="yearPct">50,0% до нашего года</span>
+    </div>
   </div>
-  <div class="quote a" style="--i:4">После этого сообщения моя жизнь изменилась.<span class="sign">— Егор</span></div>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#0b0b14,#2b1240);--c1:#fe2c55;--c2:#25f4ee">
-  <div class="kicker a">11 июня</div>
-  <h2 class="a">А потом я наткнулся на твой репост</h2>
-  <div class="tt a">
-    <div class="vid"><span>ай ладно заебал, нравишься ты мне</span></div>
-    <div class="cap"><small>репост · kiss angel</small>я не настолько смелая, чтобы ему сказать</div>
+  <div class="hud-right">
+    <div class="star-dots" id="starDots"></div>
+    <button class="icon-btn" id="soundBtn" aria-label="Звук" title="Звук звёзд">
+      <svg id="soundIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+    </button>
   </div>
-  <span class="sign a" style="margin:-6px 0 14px">и да, это твой старый ник)</span>
-  <p class="a">Ты говорила, что друзей-парней у тебя нет. Значит… это про меня? Я начал выяснять.</p>
+</header>
+
+<section class="intro" id="intro">
+  <div class="intro-date">11 июня · 02:43 — 11 декабря</div>
+  <h1>Шесть звёзд для моей <em>звёздочки</em></h1>
+  <p>На этом небе зажглись наши полгода. Открой звёзды одну за другой, чтобы собрать созвездие и встретить рассвет.</p>
+  <button class="cta-btn" id="startBtn">Открыть небо ✦</button>
 </section>
 
-<section class="slide" style="--bg:linear-gradient(165deg,#120a2e,#3a1478);--c1:#9b7bff;--c2:#ff5fa2">
-  <div class="kicker a">11 июня · ночь</div>
-  <p class="a">Это было про меня.</p>
-  <div class="big a">02:43</div>
-  <h2 class="a">ты стала моей девушкой</h2>
-  <p class="a">Самая важная минута этого года.</p>
-</section>
+<div class="sky-hint hidden" id="skyHint">
+  <span id="hintText">Нажми на первую звезду · небо можно вращать пальцем</span>
+  <button class="dawn-trigger" id="dawnBtn">✦ Встретить рассвет</button>
+</div>
 
-<section class="slide" style="--bg:linear-gradient(165deg,#1a0636,#6b1d8c);--c1:#d16bff;--c2:#ff7a9c">
-  <div class="kicker a">С той самой минуты прошло</div>
-  <div class="big a tnum" data-live="days" style="font-size:clamp(50px,15vw,92px)">…</div>
-  <div class="mid a tnum" data-live="hms">…</div>
-  <p class="a tnum">или <b data-live="months">…</b></p>
-  <p class="a tnum">или <b data-live="secs">…</b> секунд. Смотри, они тикают)</p>
-</section>
+<button class="loop-pill" id="loopStopPill" aria-label="Выключить фоновый луп">
+  <span class="mini-eq"><i></i><i></i><i></i></span>
+  <span>Луп · выкл</span>
+</button>
 
-<section class="slide" style="--bg:linear-gradient(165deg,#2a0a1e,#b8325c);--c1:#ffb36b;--c2:#ff4f8b">
-  <div class="kicker a">Маленький секрет</div>
-  <h2 class="a" data-live="fiveTitle">Ровно 5 месяцев будет в 02:43</h2>
-  <div class="big a tnum" data-live="fiveCd" style="font-size:clamp(52px,17vw,96px)">…</div>
-  <p class="a" data-live="fiveSub">Полночь это красиво, но наша минута наступит чуть позже.</p>
-</section>
+<div class="sheet-wrap">
+  <article class="sheet" id="sheet" aria-live="polite">
+    <div class="sheet-inner" id="sheetInner">
+      <div class="sheet-top">
+        <div class="sheet-meta" id="sheetMeta">Звезда I</div>
+        <button class="sheet-close" id="sheetClose" aria-label="Закрыть">×</button>
+      </div>
+      <h2 id="sheetTitle">Заголовок</h2>
+      <p class="sheet-body" id="sheetBody"></p>
+      <div class="sheet-widget" id="sheetWidget"></div>
+      <div class="sheet-actions">
+        <button class="link-soft" id="backSkyBtn">К небу</button>
+        <button class="next-btn" id="nextStarBtn">Следующая звезда</button>
+      </div>
+    </div>
+  </article>
+</div>
 
-<section class="slide" style="--bg:linear-gradient(165deg,#0a2a24,#16725c);--c1:#4fffc3;--c2:#ffd56b">
-  <div class="kicker a">18 июля · Пикник Парк, Белгород</div>
-  <h2 class="a">Первая встреча</h2>
-  <p class="a"><b>Первые объятия. Первый поцелуй.</b></p>
-  <p class="a">Это было первое свидание в твоей жизни, и я стал первым, кто тебя поцеловал. Я этим очень дорожу 🥹</p>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#09203f,#2453c9);--c1:#5fb8ff;--c2:#b06bff">
-  <div class="kicker a">Наши 5 месяцев в цифрах</div>
-  <div class="big a tnum" style="font-size:clamp(46px,14.5vw,84px)"><span data-count="52000">0</span>+</div>
-  <h2 class="a">сообщений</h2>
-  <p class="a">Это примерно <b data-live="perday">…</b> сообщений в день. Каждый. Божий. День.</p>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#2b0b3d,#8a2be2);--c1:#ff6bd6;--c2:#6bd0ff">
-  <div class="kicker a">А ещё</div>
-  <div class="grid">
-    <div class="cell a"><div class="n"><span data-count="100">0</span>+</div><div class="l">встреч</div></div>
-    <div class="cell a"><div class="n"><span data-count="100">0</span>+</div><div class="l">звонков</div></div>
-    <div class="cell a"><div class="n">50–100</div><div class="l">совместных фото</div></div>
-    <div class="cell a"><div class="n">∞</div><div class="l">поцелуев (сбился со счёта)</div></div>
+<section class="letter-modal" id="letterModal">
+  <div class="letter-card">
+    <div class="letter-tag">Полгода вместе · 11 декабря 2026</div>
+    <h2>С полугодием, моя вюбимка</h2>
+    <div class="letter-text" id="letterText">
+      <p>Капец, 6 месяцев. Вроде бы многа, вроде бы и нет, не могу сказать точна. Но зато точна скажу, что на протяжении всего этого времени я ни на секунду не сомневался в том, что выбрал именно тебя. И вот щас перечисление: ты - самая красивая, милая, умная, добрая, нежная, заботливая, прекрасная, восхитительная, умопомрочительная, очаровательная, поддерживающая, внеземная, искренняя, лучезарная, уютная, волшебная, ласковая, солнечная, чуткая, невероятная, потрясающая, прелестная, неповторимая, трогательная, вдохновляющая, сказочная, чудесная, сияющая, тёплая, мечтательная, изумительная, неотразимая, светлая, гармоничная, живая, трепетная, ангельская, удивительная, безупречная, драгоценная, родная, любимая, бесценная, единственная девочка, которую я когда либо встречал. Для меня ты даже не девочка, а кошечка, которая мило и приятно мурлыкает, когда я рядом)</p>
+      <p>Да, бывает, что мы ссоримся иногда, не всегда понимаем друг друга, можем обижаца или проста нету настроениея, но в такие моменты всегда важно помнить то, насколько мы дороги друг другу, насколько сильно друг друга любим и, самое главное, насколько наша жизнь поменялась после первого дня нашего знакомства))</p>
+      <p>Я тебя безумно сильно люблю тебя, твою заботу, твою поддержку, твой голос, твою такстильность, твою по настоящему искреннюю и десткую радость, а также, самое главное, твою бесконечную любовь ко мне) Я не могу спокойно лежать, смотря в телефон, когда ты снова начинаешь меня мило называть, что то само заставляет меня непоизвольно улыбаться до ушей и крутится, потому что усидеть на месте от тех эмоций, что ты мне даришь, невозможно (мне эта очинь нравица)</p>
+      <p>Я совсем чуть чуть опоздал, хотел также в 00:00 сегодняшнего дня тебе это вручить, но, к сожалению, не палучилось. Зато получилось через день, када мы уже аффициально реально полгода вместе)</p>
+      <p><b>Люблю тебя, моя вюбимка)</b></p>
+    </div>
+    <div class="letter-sign">— Твой Егор 🤍</div>
+    <div class="letter-footer">
+      <a class="archive-link" href="./5-months/">Архив: наши 5 месяцев</a>
+      <button class="next-btn" id="returnStarsBtn">Смотреть на созвездие</button>
+    </div>
   </div>
 </section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#1b0d05,#a8481c);--c1:#ffb35c;--c2:#ff5f7e">
-  <div class="kicker a">Твой топ моментов</div>
-  <h2 class="a">Топ-4 за 5 месяцев</h2>
-  <ol class="top">
-    <li class="a"><span class="num">1</span><span class="tx">Первая прогулка вместе</span></li>
-    <li class="a"><span class="num">2</span><span class="tx">Первый поцелуй<small>твой первый в жизни 🤍</small></span></li>
-    <li class="a"><span class="num">3</span><span class="tx">Первый раз у тебя дома</span></li>
-    <li class="a"><span class="num">4</span><span class="tx">Первый раз у меня дома</span></li>
-  </ol>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#300a24,#d1427a);--c1:#ffd1e3;--c2:#ff7a59">
-  <div class="kicker a">Чем мы занимаемся больше всего</div>
-  <div class="meter a"><div class="lab"><span>Целуемся</span><span>100%</span></div><div class="track"><div class="fill"></div></div></div>
-  <div class="meter a"><div class="lab"><span>Обнимаемся</span><span>100%</span></div><div class="track"><div class="fill"></div></div></div>
-  <div class="meter a"><div class="lab"><span>Болтаем</span><span>100%</span></div><div class="track"><div class="fill"></div></div></div>
-  <div class="meter a"><div class="lab"><span>Тиктоки и ютуб</span><span>100%</span></div><div class="track"><div class="fill"></div></div></div>
-  <div class="meter a"><div class="lab"><span>Гуляем</span><span>100%</span></div><div class="track"><div class="fill"></div></div></div>
-  <p class="a" style="margin-top:10px">Статистика не врёт: с тобой всё на максимум.</p>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#07170d,#146b3a);--c1:#1ed760;--c2:#ff6aa8">
-  <div class="kicker a" style="text-align:center">Песня наших 5 месяцев</div>
-  <div class="vinyl a"></div>
-  <h2 class="a" style="text-align:center;margin-bottom:4px">ток</h2>
-  <p class="a" style="text-align:center"><b>zhanulka</b></p>
-  <p class="a" style="text-align:center">Твоя любимая песня и первая, которую я добавил в любимые в Spotify.</p>
-  <div class="a" style="text-align:center;margin-top:6px">
-    <a class="btn" href="https://open.spotify.com/search/zhanulka%20%D1%82%D0%BE%D0%BA" target="_blank" rel="noopener">▶ Включить</a>
-  </div>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#1a1030,#5c3d99);--c1:#ffc2e0;--c2:#5b8cff">
-  <div class="kicker a">Факт, который знаешь только ты</div>
-  <h2 class="a">У меня два голоса</h2>
-  <div class="two">
-    <div class="mode cute a"><div class="e">🥺</div><div><b>Когда я с тобой</b><span>миленький голосок, веду себя как ребёнок</span></div></div>
-    <div class="mode grim a"><div class="e">😐</div><div><b>Кто-то зашёл или позвонил</b><span>грубый голос, серьёзный Егор</span></div></div>
-  </div>
-  <p class="a">Тот, первый, только для тебя.</p>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#2a0618,#c2185b);--c1:#ff9ec7;--c2:#ffcc70">
-  <div class="kicker a">Ты для меня</div>
-  <div class="cloud">
-    <span class="a" style="font-size:44px">Кися</span>
-    <span class="a" style="font-size:24px">киса</span>
-    <span class="a" style="font-size:32px">звёздочка</span>
-    <span class="a" style="font-size:22px">кошечка</span>
-    <span class="a" style="font-size:36px">малышка</span>
-    <span class="a" style="font-size:24px">зайка</span>
-    <span class="a" style="font-size:28px">булочка</span>
-    <span class="a" style="font-size:22px">буся</span>
-    <span class="a" style="font-size:34px">принцесса</span>
-    <span class="a" style="font-size:22px">милашка</span>
-    <span class="a" style="font-size:30px">любимка</span>
-    <span class="a" style="font-size:26px">харошенькая девочка</span>
-  </div>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#200b33,#7b2fa8);--c1:#ff7ad9;--c2:#7ad7ff">
-  <div class="kicker a">За что я тебя люблю</div>
-  <h2 class="a">Список длинный, вот начало</h2>
-  <div class="chips">
-    <span class="chip a">тактильность</span>
-    <span class="chip a">доброта</span>
-    <span class="chip a">понимание</span>
-    <span class="chip a">твоё милое поведение</span>
-    <span class="chip a">как мило ты меня называешь</span>
-    <span class="chip a">твоя любовь ко мне</span>
-    <span class="chip a">твои оговорки</span>
-    <span class="chip a">твоя мимика</span>
-    <span class="chip a">и вообще всё, что ты делаешь</span>
-  </div>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#2b1a05,#c77d12);--c1:#ffe066;--c2:#ff6b8b">
-  <div class="kicker a">Отдельно обожаю</div>
-  <div class="lv a"><s>Л</s>→<em>В</em></div>
-  <p class="a">Когда ты иногда не выговариваешь «л», и вместо неё получается «в».</p>
-  <p class="a">Так что ты у меня не просто любимка. Ты <b>вюбимка</b> 🤍</p>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#2e0710,#b3243b);--c1:#ff8a65;--c2:#ff4f8b">
-  <div class="kicker a">Режим «злюка»</div>
-  <div class="a"><span class="angry">😤</span></div>
-  <p class="a">Ты топаешь ножкой или бьёшь рукой по кровати…</p>
-  <div class="uti a">ути какая)</div>
-  <p class="a">…и ты злишься ещё сильнее. Но уже милее и с улыбкой.</p>
-  <h2 class="a" style="margin-top:6px">Обожаю.</h2>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#1d0b2b,#a3366b);--c1:#ffb0d0;--c2:#8f7bff">
-  <div class="greenwash"></div>
-  <div class="kicker a">Мой любимый цвет</div>
-  <p class="a" style="color:#fff">До того, как я тебя встретил, я думал, что мой любимый цвет — зелёный<span class="swatch"></span></p>
-  <p class="quote a" style="--i:3">Но оказалось, что мой самый-самый любимый цвет — это цвет моих глаз, которые я вижу в отражении твоих)</p>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#0d1a33,#3b5bdb);--c1:#ffd6f0;--c2:#6bffd8">
-  <div class="kicker a">Что дальше</div>
-  <h2 class="a">Наш план</h2>
-  <ul class="todo">
-    <li class="a"><span class="box"></span>Съехаться</li>
-    <li class="a"><span class="box"></span>Пожениться</li>
-    <li class="a"><span class="box"></span>Завести котёнка 🐱</li>
-    <li class="a ok"><span class="box">✓</span><span>Всегда-всегда быть рядом<small>уже выполняется</small></span></li>
-  </ul>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#1a0620,#5a1440);--c1:#ff6aa8;--c2:#ffb36b">
-  <div class="kicker a">И самое главное</div>
-  <div class="letter">
-    <p class="a">Спустя столько времени, проведённого с тобой, я ни разу не усомнился в том, что сделал правильный выбор)</p>
-    <p class="a">Просыпаясь утром нового дня, я понимаю, что люблю тебя ещё сильнее, чем вчера, и так продолжается все 5 месяцев.</p>
-    <p class="a">И даже если мне плохо, трудно и так далее, я всегда чувствую облегчение на душе, когда вспоминаю, что ты моя девушка)</p>
-    <p class="a"><b>Люблю тебя, звёздочка))</b></p>
-  </div>
-  <span class="sign a">Твой Егор — самый любимый и самый любящий, заботливый, добрый, милый парень 🤍</span>
-</section>
-
-<section class="slide" style="--bg:linear-gradient(165deg,#2a0524,#e0457b);--c1:#ffd1e3;--c2:#ff9a5c">
-  <div class="kicker a">5 месяцев</div>
-  <h1 class="a">Люблю тебя, малышка)</h1>
-  <p class="a tnum">и это уже <b data-live="short">…</b></p>
-  <p class="a">И это только начало 🤍</p>
-  <div class="a" style="margin-top:14px"><button class="btn w" id="again">↺ Посмотреть ещё раз</button></div>
-</section>
-
-</main>
 
 <script>
-// 11 июня 02:43 по МСК. МСК без перехода на летнее время, поэтому смещение +3 постоянное
-const START = Date.UTC(2026, 5, 10, 23, 43, 0);
-const FIVE = Date.UTC(2026, 10, 10, 23, 43, 0);
+(() => {
+  'use strict';
 
-const slides = [...document.querySelectorAll('.slide')];
-const barsEl = document.getElementById('bars');
-const hint = document.getElementById('hint');
-let cur = 0;
+  // 11 июня 02:43 по МСК, смещение +3 постоянное
+  const START = Date.UTC(2026, 5, 10, 23, 43, 0);
+  const ONE_YEAR = Date.UTC(2027, 5, 10, 23, 43, 0);
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || window.innerWidth < 768;
 
-slides.forEach(s => {
-  s.querySelectorAll('.a').forEach((el, i) => { if (!el.style.getPropertyValue('--i')) el.style.setProperty('--i', i); });
-  const b = document.createElement('div'); b.className = 'bar'; b.innerHTML = '<i></i>'; barsEl.appendChild(b);
-});
-const bars = [...barsEl.children];
+  const MONTHS = [
+    {
+      id: 0,
+      pos: [0.0, 0.44, 0.12],
+      labelOffset: [0, 32],
+      label: 'Твой звук',
+      meta: 'Звезда I · Моя музыка',
+      title: 'Ты звучишь в каждом моём бите',
+      body: 'Каждый новый трек и каждый бит, который я пишу, я всегда ассоциирую с тобой — и вкладываю туда то настроение, которое звучит у меня в голове, когда думаю о тебе.',
+      widget: 'pads',
+      temp: 12000,
+      note: 523.25
+    },
+    {
+      id: 1,
+      pos: [-0.82, 0.86, -0.15],
+      labelOffset: [0, -32],
+      label: 'Мой пульс',
+      meta: 'Звезда II · Как ты на меня действуешь',
+      title: 'Мой пульс',
+      body: 'Я реально не могу спокойно лежать с телефоном, когда ты снова начинаешь меня мило называть — улыбаюсь до ушей и кручусь на месте. Проверь сама)',
+      widget: 'pulse',
+      temp: 9400,
+      note: 587.33
+    },
+    {
+      id: 2,
+      pos: [-1.06, 0.08, 0.18],
+      labelOffset: [0, 32],
+      label: 'Джекпот',
+      meta: 'Звезда III · Шансы на тебя — 100%',
+      title: 'Звёздная рулетка',
+      body: 'Покрути слот — проверим, какая ты сегодня. Спойлер: проиграть тут невозможно ✦',
+      widget: 'slot',
+      temp: 7200,
+      note: 659.25
+    },
+    {
+      id: 3,
+      pos: [0.0, -0.94, -0.05],
+      labelOffset: [0, 34],
+      label: 'Секрет',
+      meta: 'Звезда IV · Сотри звёздную пыль',
+      title: 'Тайный билет в будущее',
+      body: 'Сотри золотой слой пальцем — там спрятано то, что нас скоро ждёт ✦',
+      widget: 'scratch',
+      temp: 6200,
+      note: 783.99
+    },
+    {
+      id: 4,
+      pos: [1.06, 0.08, -0.12],
+      labelOffset: [0, 32],
+      label: 'До года',
+      meta: 'Звезда V · Половина пути пройдена',
+      title: 'Загадай желание на наш год',
+      body: 'Ровно половина пути до нашего первого года уже позади. Загадай желание про нас — и запусти падающую звезду прямо в небо.',
+      widget: 'wish',
+      temp: 8600,
+      note: 880.0
+    },
+    {
+      id: 5,
+      pos: [0.82, 0.86, 0.14],
+      labelOffset: [0, -32],
+      label: 'Наш котик',
+      meta: 'Звезда VI · Хранитель твоих снов',
+      title: 'Котик, который спит рядом с тобой',
+      body: 'Подарил тебе мягкого котика — а он стал твоим любимым и теперь греет тебя каждой ночью 🤍 Погладь его, он замурчит.',
+      widget: 'cat',
+      temp: 10800,
+      note: 987.77
+    }
+  ];
 
-function plural(n, f) {
-  const a = Math.abs(n) % 100, b = a % 10;
-  if (a > 10 && a < 20) return f[2];
-  if (b > 1 && b < 5) return f[1];
-  if (b === 1) return f[0];
-  return f[2];
-}
-const D = ['день', 'дня', 'дней'], H = ['час', 'часа', 'часов'], M = ['минута', 'минуты', 'минут'],
-      S = ['секунда', 'секунды', 'секунд'], MO = ['месяц', 'месяца', 'месяцев'];
-const pad = n => String(n).padStart(2, '0');
-const fmt = n => n.toLocaleString('ru-RU');
+  const SLOT_WORDS = [
+    'Вюбимка', 'Кися', 'Звёздочка', 'Кошечка', 'Малышка',
+    'Принцесса', 'Булочка', 'Зайка', 'Внеземная', 'Неповторимая',
+    'Волшебная', 'Драгоценная', 'Лучезарная', 'Солнечная', 'Родная',
+    'Неотразимая', 'Искренняя', 'Бесценная', 'Уютная', 'Сказочная'
+  ];
 
-function addMonths(ts, k) { const d = new Date(ts); d.setUTCMonth(d.getUTCMonth() + k); return d.getTime(); }
-
-function tick() {
-  const now = Date.now();
-  const ms = Math.max(0, now - START);
-  const days = Math.floor(ms / 864e5);
-  const h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
-
-  let mo = 0;
-  while (addMonths(START, mo + 1) <= now) mo++;
-  const rest = now - addMonths(START, mo);
-  const rd = Math.floor(rest / 864e5);
-
-  const v = {
-    days: `${days} ${plural(days, D)}`,
-    hms: `${h} ${plural(h, H)} ${pad(m)} мин ${pad(s)} сек`,
-    months: `${mo} ${plural(mo, MO)} ${rd} ${plural(rd, D)} ${pad(h)}:${pad(m)}:${pad(s)}`,
-    secs: fmt(Math.floor(ms / 1e3)),
-    short: `${days} ${plural(days, D)} ${pad(h)}:${pad(m)}:${pad(s)}`,
-    perday: fmt(Math.round(52000 / Math.max(1, (now - Date.UTC(2026, 4, 18, 13, 34)) / 864e5)))
+  const NICK_REACTIONS = {
+    'котёнок': { boost: 22, msg: 'уже непроизвольно улыбаюсь до ушей)' },
+    'зайка': { boost: 24, msg: 'усидеть на месте просто невозможно' },
+    'хороший мальчик': { boost: 32, msg: 'всё, я растаял, мне эта очинь нравица)' },
+    'бусинка': { boost: 26, msg: 'кручусь с телефоном и сияю 🤍' }
   };
 
-  const left = FIVE - now;
-  if (left > 0) {
-    const lh = Math.floor(left / 36e5), lm = Math.floor(left / 6e4) % 60, ls = Math.floor(left / 1e3) % 60;
-    v.fiveTitle = 'Ровно 5 месяцев будет в 02:43. Осталось';
-    v.fiveCd = `${pad(lh)}:${pad(lm)}:${pad(ls)}`;
-    v.fiveSub = 'Полночь это красиво, но наша минута наступит чуть позже.';
-  } else {
-    v.fiveTitle = 'Ровно 5 месяцев исполнилось 11 ноября в';
-    v.fiveCd = '02:43';
-    v.fiveSub = 'Нашу минуту я встретил, думая о тебе 🤍';
+  const CAT_MOODS = [
+    'муррр... мягко грею Дашеньку 🤍',
+    'жмурится и мурчит под твоей рукой ✦',
+    'любит спать рядом с тобой каждый вечер',
+    'передаёт, что я тебя безумно люблю 🤍'
+  ];
+
+  const EDGES = [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 0]];
+
+  const canvas = document.getElementById('gl');
+  const gl = canvas.getContext('webgl', {
+    antialias: true,
+    alpha: false,
+    depth: false,
+    stencil: false,
+    powerPreference: 'high-performance',
+    preserveDrawingBuffer: false
+  });
+
+  if (!gl) {
+    document.body.innerHTML = '<div style="padding:32px;color:#fff;text-align:center">Нужна поддержка WebGL для отображения звёздного неба.</div>';
+    return;
   }
 
-  document.querySelectorAll('[data-live]').forEach(el => {
-    const t = v[el.dataset.live];
-    if (t !== undefined && el.textContent !== t) el.textContent = t;
-  });
-}
-tick();
-setInterval(tick, 250);
+  function compileShader(type, src) {
+    const sh = gl.createShader(type);
+    gl.shaderSource(sh, src);
+    gl.compileShader(sh);
+    if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+      console.error('Shader error:', gl.getShaderInfoLog(sh));
+      throw new Error(gl.getShaderInfoLog(sh));
+    }
+    return sh;
+  }
 
-function countUp(slide) {
-  slide.querySelectorAll('[data-count]').forEach(el => {
-    const to = +el.dataset.count, t0 = performance.now(), dur = 1600;
-    const step = t => {
-      const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-      el.textContent = fmt(Math.round(to * e));
-      if (k < 1) requestAnimationFrame(step);
+  function createProgram(vsSrc, fsSrc) {
+    const p = gl.createProgram();
+    gl.attachShader(p, compileShader(gl.VERTEX_SHADER, vsSrc));
+    gl.attachShader(p, compileShader(gl.FRAGMENT_SHADER, fsSrc));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) {
+      console.error('Program link error:', gl.getProgramInfoLog(p));
+      throw new Error(gl.getProgramInfoLog(p));
+    }
+    return p;
+  }
+
+  const FS_VS = `
+    attribute vec2 aPos;
+    varying vec2 vUv;
+    void main() {
+      vUv = aPos * 0.5 + 0.5;
+      gl_Position = vec4(aPos, 0.0, 1.0);
+    }
+  `;
+
+  const BAKE_FS = `
+    precision highp float;
+    varying vec2 vUv;
+    uniform int uFace;
+
+    float hash13(vec3 p) {
+      p = fract(p * 0.1031);
+      p += dot(p, p.zyx + 31.32);
+      return fract((p.x + p.y) * p.z);
+    }
+
+    float vnoise(vec3 p) {
+      vec3 i = floor(p);
+      vec3 f = fract(p);
+      f = f * f * (3.0 - 2.0 * f);
+      float n000 = hash13(i + vec3(0.0, 0.0, 0.0));
+      float n100 = hash13(i + vec3(1.0, 0.0, 0.0));
+      float n010 = hash13(i + vec3(0.0, 1.0, 0.0));
+      float n110 = hash13(i + vec3(1.0, 1.0, 0.0));
+      float n001 = hash13(i + vec3(0.0, 0.0, 1.0));
+      float n101 = hash13(i + vec3(1.0, 0.0, 1.0));
+      float n011 = hash13(i + vec3(0.0, 1.0, 1.0));
+      float n111 = hash13(i + vec3(1.0, 1.0, 1.0));
+      return mix(
+        mix(mix(n000, n100, f.x), mix(n010, n110, f.x), f.y),
+        mix(mix(n001, n101, f.x), mix(n011, n111, f.x), f.y),
+        f.z
+      );
+    }
+
+    float fbm5(vec3 p) {
+      float sum = 0.0, amp = 0.5, tot = 0.0;
+      for (int i = 0; i < 5; i++) {
+        sum += amp * vnoise(p);
+        tot += amp;
+        p = p * 2.08 + vec3(11.3, 7.1, 19.7);
+        amp *= 0.5;
+      }
+      return sum / tot;
+    }
+
+    float ridged5(vec3 p) {
+      float sum = 0.0, amp = 0.5, tot = 0.0;
+      for (int i = 0; i < 5; i++) {
+        float n = 1.0 - abs(2.0 * vnoise(p) - 1.0);
+        sum += amp * n * n;
+        tot += amp;
+        p = p * 2.15 + vec3(5.7, 13.4, 3.9);
+        amp *= 0.52;
+      }
+      return sum / tot;
+    }
+
+    vec3 faceDir(int face, vec2 uv) {
+      vec2 p = uv * 2.0 - 1.0;
+      if (face == 0) return normalize(vec3( 1.0, -p.y, -p.x));
+      if (face == 1) return normalize(vec3(-1.0, -p.y,  p.x));
+      if (face == 2) return normalize(vec3( p.x,  1.0,  p.y));
+      if (face == 3) return normalize(vec3( p.x, -1.0, -p.y));
+      if (face == 4) return normalize(vec3( p.x, -p.y,  1.0));
+      return normalize(vec3(-p.x, -p.y, -1.0));
+    }
+
+    vec4 encodeRGBM(vec3 col) {
+      const float MAX_R = 6.0;
+      vec3 c = clamp(col / MAX_R, 0.0, 1.0);
+      float m = max(max(c.r, c.g), max(c.b, 1e-4));
+      m = ceil(m * 255.0) / 255.0;
+      return vec4(c / m, m);
+    }
+
+    void main() {
+      vec3 D = faceDir(uFace, vUv);
+
+      vec3 pole = normalize(vec3(-0.58, 0.76, 0.28));
+      vec3 core = normalize(vec3(0.38, 0.16, -0.91));
+      core = normalize(core - pole * dot(core, pole));
+
+      float sb = dot(D, pole);
+      float cd = dot(D, core);
+      float lon = 0.42 + 0.58 * smoothstep(-0.65, 0.95, cd);
+      float scaleH = 0.195;
+      float disc = exp(-0.5 * sb * sb / (scaleH * scaleH));
+      float dpl = exp(-0.5 * sb * sb / (scaleH * 0.44 * scaleH * 0.44));
+      float bulge = pow(max(cd, 0.0), 3.6) * exp(-0.5 * sb * sb / (0.125 * 0.125));
+
+      vec3 qd = D * 3.8 + 0.52 * vec3(fbm5(D * 2.8), fbm5(D * 2.8 + 17.3), fbm5(D * 2.8 + 37.1));
+      float fil = ridged5(qd * 1.9);
+      float bulk = smoothstep(0.28, 0.80, fbm5(D * 2.6 + 5.4));
+      float tau = 2.15 * dpl * lon * (0.26 * bulk + 1.55 * smoothstep(0.32, 0.86, fil) * (0.35 + 0.65 * bulk));
+      vec3 ext = exp(-tau * vec3(1.0, 1.30, 1.66));
+
+      vec3 qm = D * 4.4 + 0.36 * vec3(fbm5(D * 3.6 + 9.2), fbm5(D * 3.6 + 21.7), fbm5(D * 3.6 + 43.0));
+      float clump = 0.42 + 0.98 * fbm5(qm * 1.35);
+      float milky = disc * lon * clump + 1.45 * bulge;
+      vec3 cCool = vec3(0.30, 0.46, 0.88);
+      vec3 cWarm = vec3(1.00, 0.80, 0.54);
+      vec3 col = 0.145 * milky * mix(cCool, cWarm, clamp(0.06 + 1.15 * bulge + 0.68 * (clump - 0.68), 0.0, 1.0)) * ext;
+
+      float region = smoothstep(0.50, 0.84, fbm5(D * 1.7 + 14.2));
+      vec3 qn = D * 5.2 + 0.52 * vec3(fbm5(D * 3.5 + 3.1), fbm5(D * 3.5 + 27.4), fbm5(D * 3.5 + 51.2));
+      float hii = region * smoothstep(0.56, 0.94, ridged5(qn * 1.25));
+      float refl = smoothstep(0.52, 0.88, fbm5(qn * 0.95 + 29.0)) * (0.2 + 0.8 * region);
+      float host = 0.12 + 0.88 * disc * lon;
+      vec3 cEmis = vec3(0.92, 0.28, 0.40);
+      vec3 cRefl = vec3(0.24, 0.45, 0.94);
+      col += 0.056 * host * (cEmis * hii * 1.2 + cRefl * refl * 0.85) * sqrt(ext);
+
+      col += vec3(0.0028, 0.0046, 0.012) * (0.75 + 0.25 * disc);
+      gl_FragColor = encodeRGBM(col);
+    }
+  `;
+
+  const SKY_FS = `
+    precision highp float;
+    varying vec2 vUv;
+
+    uniform samplerCube uSkyMap;
+    uniform mat3 uCamRot;
+    uniform float uTanHalfFov;
+    uniform float uAspect;
+    uniform float uDawn;
+    uniform float uLitRatio;
+    uniform float uTime;
+
+    vec3 decodeRGBM(vec4 m) {
+      return m.rgb * (m.a * 6.0);
+    }
+
+    vec3 transpose_mul(mat3 m, vec3 v) {
+      return vec3(dot(m[0], v), dot(m[1], v), dot(m[2], v));
+    }
+
+    vec3 acesFilm(vec3 x) {
+      float a = 2.51;
+      float b = 0.03;
+      float c = 2.43;
+      float d = 0.59;
+      float e = 0.14;
+      return clamp((x * (a * x + b)) / (x * (c * x + d) + e), 0.0, 1.0);
+    }
+
+    float ign(vec2 p) {
+      return fract(52.9829189 * fract(dot(p, vec2(0.06711056, 0.00583715))));
+    }
+
+    void main() {
+      vec2 ndc = vUv * 2.0 - 1.0;
+      vec3 localDir = normalize(vec3(ndc.x * uAspect * uTanHalfFov, ndc.y * uTanHalfFov, -1.0));
+      vec3 D = normalize(uCamRot * localDir);
+
+      vec3 spaceCol = decodeRGBM(textureCube(uSkyMap, D));
+
+      float curveDrop = (D.x * D.x) * 0.18;
+      float horizonY = -0.35 - curveDrop;
+      float h = D.y - horizonY;
+      float hPos = max(h, 0.0);
+
+      float sunElev = mix(-0.375, -0.255, uDawn) + uLitRatio * 0.018 * (1.0 - uDawn);
+      float sunAzim = mix(-0.18, -0.05, uDawn);
+      vec3 sunDir = normalize(vec3(sin(sunAzim), sunElev, -cos(sunAzim)));
+
+      float cosTheta = dot(D, sunDir);
+      float sunAng = acos(clamp(cosTheta, -1.0, 1.0));
+      float sunSide = smoothstep(-0.2, 0.96, cosTheta);
+
+      float thinAtmo = exp(-hPos * mix(11.5, 6.2, uDawn));
+      float midAtmo  = exp(-hPos * mix(4.6, 2.75, uDawn));
+      float limbGlow = exp(-pow((h - 0.008) * mix(32.0, 22.0, uDawn), 2.0));
+
+      float g = 0.82;
+      float mie = (1.0 - g * g) / (4.0 * 3.14159 * pow(max(1.0 + g * g - 2.0 * g * cosTheta, 0.003), 1.5));
+      float broadSun = pow(max(cosTheta, 0.0), 6.0);
+      float tightSun = pow(max(cosTheta, 0.0), 42.0);
+
+      vec3 colRayleigh = mix(vec3(0.035, 0.10, 0.32), vec3(0.09, 0.18, 0.44), uDawn);
+      vec3 colTwilight = vec3(0.48, 0.16, 0.30);
+      vec3 colGold     = mix(vec3(1.0, 0.38, 0.16), vec3(1.0, 0.58, 0.24), clamp(uDawn * 1.1 + uLitRatio * 0.2, 0.0, 1.0));
+      vec3 colRimBlue  = vec3(0.24, 0.56, 1.0);
+
+      vec3 atmo = vec3(0.0);
+      atmo += colRayleigh * midAtmo * mix(0.14, 0.28, uDawn);
+      atmo += colRimBlue * limbGlow * mix(0.24, 0.16, uDawn) * (0.4 + 0.6 * (1.0 - broadSun));
+      atmo += colTwilight * thinAtmo * mix(0.18, 0.32, uDawn) * (0.35 + 0.65 * sunSide);
+      atmo += colGold * thinAtmo * mix(0.30, 0.62, uDawn) * (0.14 + 0.86 * broadSun);
+      atmo += colGold * limbGlow * mix(0.45, 0.82, uDawn) * pow(sunSide, 1.6);
+
+      float coronaAmp = mix(0.26, 0.68, uDawn) + uLitRatio * 0.08;
+      atmo += colGold * (mie * 0.016 + tightSun * 0.24) * coronaAmp * smoothstep(-0.12, 0.08, h);
+
+      float aboveHorizon = smoothstep(-0.012, 0.018, h);
+      float sunR = 0.017;
+      float discMask = 1.0 - smoothstep(sunR * 0.78, sunR * 1.22, sunAng);
+      float limbDark = pow(clamp(1.0 - (sunAng / sunR) * (sunAng / sunR), 0.0, 1.0), 0.42);
+      vec3 sunDisc = vec3(1.0, 0.92, 0.76) * discMask * (1.5 + 4.8 * limbDark) * aboveHorizon * smoothstep(0.15, 0.65, uDawn);
+      vec3 sunCorona = vec3(1.0, 0.76, 0.46) * exp(-sunAng * 18.0) * mix(0.18, 0.95, uDawn) * smoothstep(-0.06, 0.04, h);
+
+      vec3 sunLocal = transpose_mul(uCamRot, sunDir);
+      vec3 flare = vec3(0.0);
+      if (sunLocal.z < -0.05) {
+        vec2 sunNdc = vec2(sunLocal.x / (-sunLocal.z * uAspect * uTanHalfFov), sunLocal.y / (-sunLocal.z * uTanHalfFov));
+        vec2 dp = ndc - sunNdc;
+        float anam = exp(-abs(dp.y) * 85.0) * exp(-abs(dp.x) * 2.6);
+        float flareVis = mix(0.08, 0.34, uDawn);
+        flare += mix(vec3(0.55, 0.76, 1.0), vec3(1.0, 0.76, 0.46), 0.72) * anam * flareVis;
+
+        vec2 g1 = -sunNdc * 0.38;
+        float d1 = length((ndc - g1) * vec2(uAspect, 1.0));
+        float ring1 = exp(-pow((d1 - 0.11) * 34.0, 2.0)) * 0.04;
+        vec2 g2 = -sunNdc * 0.78;
+        float d2 = length((ndc - g2) * vec2(uAspect, 1.0));
+        float disc2 = exp(-d2 * d2 * 65.0) * 0.03;
+        flare += vec3(1.0, 0.74, 0.56) * (ring1 + disc2) * smoothstep(0.25, 0.9, uDawn);
+      }
+
+      float earthMask = smoothstep(-0.018, 0.012, h);
+      vec3 earthCol = mix(vec3(0.004, 0.006, 0.014), vec3(0.016, 0.011, 0.022), uDawn);
+      earthCol += colGold * exp(-abs(h) * 38.0) * mix(0.06, 0.16, uDawn) * sunSide;
+
+      float skyClear = smoothstep(-0.01, 0.24, h);
+      float spaceAtten = mix(1.0, 0.68, uDawn * 0.65) * exp(-dot(atmo, vec3(0.28, 0.45, 0.22)) * 0.65);
+
+      vec3 col = spaceCol * spaceAtten * skyClear + atmo + sunDisc + sunCorona;
+      col = mix(earthCol, col, earthMask);
+      col += flare;
+
+      float vig = 1.0 - dot(ndc * vec2(0.38, 0.44), ndc * vec2(0.38, 0.44));
+      col *= clamp(vig, 0.62, 1.0);
+
+      col = acesFilm(col * 1.15);
+      col = pow(col, vec3(1.0 / 2.2));
+      col += (ign(gl_FragCoord.xy + fract(uTime) * 100.0) - 0.5) / 255.0;
+
+      gl_FragColor = vec4(col, 1.0);
+    }
+  `;
+
+  const STARS_VS = `
+    precision highp float;
+    attribute vec3 aPos;
+    attribute float aSize;
+    attribute vec3 aColor;
+    attribute float aPhase;
+
+    uniform mat4 uProjView;
+    uniform float uDpr;
+    uniform float uTime;
+    uniform float uDawn;
+
+    varying vec3 vColor;
+    varying float vAlpha;
+    varying float vPtSize;
+    varying float vCorePx;
+    varying float vBig;
+
+    void main() {
+      vec4 clip = uProjView * vec4(aPos, 1.0);
+      gl_Position = clip;
+
+      vec3 dn = normalize(aPos);
+      float horiz = 1.0 - smoothstep(-0.2, 0.55, dn.y);
+      float tw = 0.86 + 0.14 * sin(uTime * (1.1 + fract(aPhase) * 2.1) + aPhase * 6.2831);
+      float scint = mix(1.0, tw, 0.25 + 0.55 * horiz);
+
+      float horizonY = -0.35 - (dn.x * dn.x) * 0.18;
+      float horizonFade = smoothstep(horizonY + 0.005, horizonY + 0.11, dn.y);
+      float dawnSurvive = mix(1.0, smoothstep(0.75, 2.4, aSize) * 0.52 + 0.42, uDawn);
+
+      vColor = aColor;
+      vAlpha = scint * horizonFade * dawnSurvive;
+      vBig = smoothstep(2.1, 3.8, aSize);
+
+      float distScale = clamp(18.0 / max(clip.w, 1.0), 0.78, 1.38);
+      // держим ширину ядра >= 0.82 * uDpr и спрайт >= 5px, иначе субпиксельные звёзды мигают и пропадают при движении камеры
+      vCorePx = max(0.82, aSize * 0.56 * distScale) * uDpr;
+      float pt = clamp(vCorePx * mix(6.2, 9.5, vBig), 5.0 * uDpr, 32.0 * uDpr);
+      vPtSize = pt;
+      gl_PointSize = pt;
+    }
+  `;
+
+  const STARS_FS = `
+    precision highp float;
+    varying vec3 vColor;
+    varying float vAlpha;
+    varying float vPtSize;
+    varying float vCorePx;
+    varying float vBig;
+
+    void main() {
+      vec2 dPx = (gl_PointCoord - 0.5) * vPtSize;
+      float r2Px = dot(dPx, dPx);
+      float maxR = vPtSize * 0.5;
+      if (r2Px > maxR * maxR) discard;
+
+      float s2 = vCorePx * vCorePx;
+      float core = exp(-0.5 * r2Px / s2);
+      float halo = 0.24 * exp(-0.5 * r2Px / (s2 * 7.5));
+
+      float spike = 0.0;
+      if (vBig > 0.02) {
+        vec2 pn = dPx / maxR;
+        float sx = exp(-abs(pn.y) * 26.0) * exp(-abs(pn.x) * 3.4);
+        float sy = exp(-abs(pn.x) * 26.0) * exp(-abs(pn.y) * 3.4);
+        spike = (sx + sy) * 0.34 * vBig;
+      }
+
+      float edge = smoothstep(maxR, maxR * 0.65, sqrt(r2Px));
+      float I = (core * 1.15 + halo + spike) * edge * vAlpha;
+      vec3 col = mix(vColor, vec3(1.0, 0.99, 0.96), clamp(core * 0.72, 0.0, 1.0));
+      gl_FragColor = vec4(col * I, 1.0);
+    }
+  `;
+
+  const HERO_VS = `
+    precision highp float;
+    attribute vec2 aQuad;
+    uniform mat4 uProjView;
+    uniform vec3 uStarPos;
+    uniform vec3 uCamRight;
+    uniform vec3 uCamUp;
+    uniform float uScale;
+
+    varying vec2 vP;
+
+    void main() {
+      vP = aQuad;
+      vec3 worldPos = uStarPos + (uCamRight * aQuad.x + uCamUp * aQuad.y) * uScale;
+      gl_Position = uProjView * vec4(worldPos, 1.0);
+    }
+  `;
+
+  const HERO_FS = `
+    precision highp float;
+    varying vec2 vP;
+
+    uniform float uTime;
+    uniform float uUnlocked;
+    uniform float uLit;
+    uniform float uFlash;
+    uniform float uFocus;
+    uniform float uPulse;
+    uniform float uDim;
+    uniform vec3 uBaseTint;
+    uniform float uSeed;
+
+    float hash21(vec2 p) {
+      p = fract(p * vec2(123.34, 456.21));
+      p += dot(p, p + 45.32);
+      return fract(p.x * p.y);
+    }
+
+    float n2(vec2 p) {
+      vec2 i = floor(p), f = fract(p);
+      f = f * f * (3.0 - 2.0 * f);
+      return mix(
+        mix(hash21(i), hash21(i + vec2(1.0, 0.0)), f.x),
+        mix(hash21(i + vec2(0.0, 1.0)), hash21(i + vec2(1.0, 1.0)), f.x),
+        f.y
+      );
+    }
+
+    float fbm2(vec2 p) {
+      float v = 0.0, a = 0.5;
+      for (int i = 0; i < 4; i++) {
+        v += a * n2(p);
+        p = p * 2.07 + vec2(7.3, 13.1);
+        a *= 0.5;
+      }
+      return v;
+    }
+
+    void main() {
+      vec2 p = vP;
+      float r = length(p);
+      if (r > 1.0) discard;
+
+      float ang = atan(p.y, p.x);
+
+      float dormantCore = exp(-r * 28.0) * 0.24 + exp(-r * 11.0) * 0.055;
+      float dormantRing = exp(-pow((r - 0.11) * 48.0, 2.0)) * 0.045;
+      vec3 dormantCol = vec3(0.68, 0.78, 0.96) * (dormantCore + dormantRing);
+
+      vec3 warmGold = vec3(1.0, 0.76, 0.44);
+      vec3 deepAmber = vec3(0.95, 0.48, 0.32);
+      vec3 tint = mix(uBaseTint, warmGold, uLit);
+
+      float coreR = mix(0.036, 0.088, uFocus) * mix(0.86, 1.08, uLit);
+      float sphereT = clamp(1.0 - (r / coreR) * (r / coreR), 0.0, 1.0);
+      float gran = fbm2(p * (24.0 + uSeed * 3.0) + vec2(uTime * 0.22, -uTime * 0.16));
+      float plasma = pow(sphereT, 0.55) * (0.82 + 0.36 * gran);
+      vec3 photosphere = mix(tint * 1.15, vec3(1.0, 0.99, 0.95), pow(sphereT, 0.45)) * plasma * 1.9;
+
+      float rays = fbm2(vec2(ang * 5.0 + uSeed * 5.0, r * 5.5 - uTime * 0.26));
+      float innerCorona = exp(-r * mix(16.0, 12.5, uLit)) * (0.55 + 0.55 * rays);
+      float softAura = exp(-r * mix(6.8, 5.2, uLit)) * mix(0.14, 0.24, uLit);
+      vec3 corona = mix(tint, deepAmber, smoothstep(0.08, 0.45, r) * 0.42 * uLit) * (innerCorona * 0.85 + softAura);
+
+      float rot = 0.035 * sin(uTime * 0.25 + uSeed);
+      float ca = cos(rot), sa = sin(rot);
+      vec2 pr = mat2(ca, -sa, sa, ca) * p;
+
+      float tight = mix(92.0, 76.0, uLit);
+      float reach = mix(5.2, 3.3, uLit);
+      float sH = exp(-abs(pr.y) * tight) * exp(-abs(pr.x) * reach);
+      float sV = exp(-abs(pr.x) * tight) * exp(-abs(pr.y) * reach);
+
+      float sHr = exp(-abs(pr.y) * (tight * 0.84)) * exp(-abs(pr.x) * (reach * 0.85));
+      float sHb = exp(-abs(pr.y) * (tight * 1.18)) * exp(-abs(pr.x) * (reach * 1.18));
+      float sVr = exp(-abs(pr.x) * (tight * 0.84)) * exp(-abs(pr.y) * (reach * 0.85));
+      float sVb = exp(-abs(pr.x) * (tight * 1.18)) * exp(-abs(pr.y) * (reach * 1.18));
+
+      vec3 mainSpikes = vec3(sHr + sVr, sH + sV, sHb + sVb) * mix(vec3(0.88, 0.95, 1.0), vec3(1.0, 0.86, 0.64), uLit);
+
+      vec2 pd = vec2(pr.x + pr.y, pr.x - pr.y) * 0.7071;
+      float sD = (exp(-abs(pd.y) * 110.0) * exp(-abs(pd.x) * 7.5) + exp(-abs(pd.x) * 110.0) * exp(-abs(pd.y) * 7.5)) * 0.34;
+
+      vec3 spikes = (mainSpikes * mix(0.65, 0.92, uLit) + tint * sD) * smoothstep(1.0, 0.12, r);
+
+      float ring = 0.0;
+      if (uPulse > 0.01) {
+        float wave = fract(uTime * 0.38);
+        float ringR = 0.14 + wave * 0.42;
+        ring = exp(-pow((r - ringR) * 52.0, 2.0)) * (1.0 - wave) * 0.45 * uPulse;
+      }
+
+      float focusRing = exp(-pow((r - 0.28) * 44.0, 2.0)) * 0.14 * uFocus * (0.55 + 0.45 * sin(ang * 3.0 + uTime * 0.7));
+
+      float waveR = 0.08 + (1.0 - uFlash) * 0.72;
+      float igniteWave = exp(-pow((r - waveR) * 26.0, 2.0)) * uFlash * 0.62;
+      float igniteCore = exp(-r * 6.5) * uFlash * 0.85;
+      vec3 flashCol = vec3(1.0, 0.86, 0.58) * (igniteWave + igniteCore);
+
+      vec3 awakeCol = photosphere + corona + spikes + warmGold * (ring + focusRing);
+      vec3 col = mix(dormantCol, awakeCol, uUnlocked) + flashCol;
+      col = 1.0 - exp(-col * 1.05);
+
+      float edgeFade = smoothstep(1.0, 0.68, r);
+      float vis = mix(1.0, 0.24, uDim);
+      gl_FragColor = vec4(col * edgeFade * vis, 1.0);
+    }
+  `;
+
+  const LINE_VS = `
+    precision highp float;
+    attribute vec3 aPos;
+    attribute vec2 aUv;
+    uniform mat4 uProjView;
+    varying vec2 vUv;
+    void main() {
+      vUv = aUv;
+      gl_Position = uProjView * vec4(aPos, 1.0);
+    }
+  `;
+
+  const LINE_FS = `
+    precision highp float;
+    varying vec2 vUv;
+    uniform float uProgress;
+    uniform float uGlow;
+    uniform float uComplete;
+    uniform float uTime;
+    uniform float uDim;
+
+    void main() {
+      if (uProgress <= 0.002) discard;
+      float across = abs(vUv.y * 2.0 - 1.0);
+      float along = vUv.x;
+
+      float endFade = smoothstep(0.02, 0.11, along) * smoothstep(0.98, 0.89, along);
+      float reveal = smoothstep(uProgress + 0.025, uProgress - 0.03, along);
+
+      float beamCore = exp(-across * across * 56.0) * 0.64;
+      float beamGlow = exp(-across * across * 8.5) * 0.18;
+      float travel = 0.8 + 0.25 * sin(along * 9.0 - uTime * 2.2);
+      float energy = (beamCore + beamGlow) * reveal * travel * mix(0.76, 1.0, uComplete);
+
+      float tipMask = smoothstep(0.0, 0.06, uProgress) * smoothstep(1.0, 0.93, uProgress);
+      float tipSpark = exp(-pow((along - uProgress) * 19.0, 2.0)) * exp(-across * across * 5.0) * 1.35 * tipMask;
+
+      vec3 col = vec3(1.0, 0.78, 0.46);
+      col = mix(col, vec3(1.0, 0.96, 0.86), clamp(beamCore * 0.55 + tipSpark * 0.8, 0.0, 1.0));
+
+      float vis = mix(1.0, 0.15, uDim);
+      gl_FragColor = vec4(col * (energy * endFade + tipSpark) * vis, 1.0);
+    }
+  `;
+
+  const METEOR_FS = `
+    precision highp float;
+    varying vec2 vUv;
+    uniform float uAlpha;
+    uniform float uGold;
+    void main() {
+      float across = abs(vUv.y * 2.0 - 1.0);
+      float along = vUv.x;
+      float core = exp(-across * across * 28.0);
+      float tail = pow(clamp(along, 0.0, 1.0), 2.3) * smoothstep(1.0, 0.92, along);
+      float head = exp(-pow((along - 0.94) * 18.0, 2.0)) * exp(-across * across * 8.0) * 1.35;
+      vec3 col = mix(vec3(0.62, 0.80, 1.0), vec3(1.0, 0.82, 0.48), max(along, uGold));
+      col = mix(col, vec3(1.0, 0.98, 0.92), clamp(head * 0.7, 0.0, 1.0));
+      gl_FragColor = vec4(col * (core * tail + head) * uAlpha, 1.0);
+    }
+  `;
+
+  const bakeProg = createProgram(FS_VS, BAKE_FS);
+  const skyProg = createProgram(FS_VS, SKY_FS);
+  const starsProg = createProgram(STARS_VS, STARS_FS);
+  const heroProg = createProgram(HERO_VS, HERO_FS);
+  const lineProg = createProgram(LINE_VS, LINE_FS);
+  const meteorProg = createProgram(LINE_VS, METEOR_FS);
+
+  const fsTriBuf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, fsTriBuf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+
+  const quadBuf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+
+  const ribbonBuf = gl.createBuffer();
+
+  // запекаем Млечный Путь один раз в cubemap, иначе 5 октав fbm каждый кадр посадят Android
+  const cubeSize = isMobile ? 512 : 768;
+  const skyCubeTex = gl.createTexture();
+  gl.bindTexture(gl.TEXTURE_CUBE_MAP, skyCubeTex);
+  for (let f = 0; f < 6; f++) {
+    gl.texImage2D(gl.TEXTURE_CUBE_MAP_POSITIVE_X + f, 0, gl.RGBA, cubeSize, cubeSize, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+  }
+  gl.texParameteri(gl.TEXTURE_CUBE_MAP, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_CUBE_MAP, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_CUBE_MAP, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_CUBE_MAP, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+
+  const bakeFbo = gl.createFramebuffer();
+  gl.bindFramebuffer(gl.FRAMEBUFFER, bakeFbo);
+  gl.viewport(0, 0, cubeSize, cubeSize);
+  gl.useProgram(bakeProg);
+  gl.bindBuffer(gl.ARRAY_BUFFER, fsTriBuf);
+  const bakePosLoc = gl.getAttribLocation(bakeProg, 'aPos');
+  gl.enableVertexAttribArray(bakePosLoc);
+  gl.vertexAttribPointer(bakePosLoc, 2, gl.FLOAT, false, 0, 0);
+  const bakeFaceLoc = gl.getUniformLocation(bakeProg, 'uFace');
+
+  for (let f = 0; f < 6; f++) {
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_CUBE_MAP_POSITIVE_X + f, skyCubeTex, 0);
+    gl.uniform1i(bakeFaceLoc, f);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  gl.deleteFramebuffer(bakeFbo);
+
+  function blackbodyRGB(T) {
+    const t = Math.max(1700, Math.min(30000, T)) * 0.01;
+    let r, g, b;
+    if (t <= 66) {
+      r = 255;
+      g = 99.4708 * Math.log(t) - 161.1196;
+    } else {
+      r = 329.6987 * Math.pow(t - 60, -0.1332);
+      g = 288.1222 * Math.pow(t - 60, -0.0755);
+    }
+    if (t >= 66) b = 255;
+    else if (t <= 19) b = 0;
+    else b = 138.5177 * Math.log(t - 10) - 305.0448;
+    const c = [
+      Math.max(0, Math.min(1, r / 255)),
+      Math.max(0, Math.min(1, g / 255)),
+      Math.max(0, Math.min(1, b / 255))
+    ];
+    const lum = Math.max(0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2], 0.01);
+    return [c[0] / lum, c[1] / lum, c[2] / lum];
+  }
+
+  const STAR_COUNT = isMobile ? 2800 : 4200;
+  const starData = new Float32Array(STAR_COUNT * 8);
+  const galPole = [-0.58, 0.76, 0.28];
+  const pLen = Math.hypot(...galPole);
+  galPole[0] /= pLen; galPole[1] /= pLen; galPole[2] /= pLen;
+
+  let seed = 20260611;
+  function rand() {
+    seed = (seed * 1664525 + 1013904223) >>> 0;
+    return seed / 4294967296;
+  }
+
+  for (let i = 0; i < STAR_COUNT; i++) {
+    let x, y, z;
+    if (rand() < 0.50) {
+      const a = rand() * Math.PI * 2;
+      const lat = (rand() + rand() + rand() - 1.5) * 0.42;
+      const ca = Math.cos(lat);
+      const u = [galPole[1], -galPole[0], 0];
+      const uLen = Math.hypot(...u);
+      u[0] /= uLen; u[1] /= uLen;
+      const v = [
+        galPole[1] * u[2] - galPole[2] * u[1],
+        galPole[2] * u[0] - galPole[0] * u[2],
+        galPole[0] * u[1] - galPole[1] * u[0]
+      ];
+      x = ca * (Math.cos(a) * u[0] + Math.sin(a) * v[0]) + Math.sin(lat) * galPole[0];
+      y = ca * (Math.cos(a) * u[1] + Math.sin(a) * v[1]) + Math.sin(lat) * galPole[1];
+      z = ca * (Math.cos(a) * u[2] + Math.sin(a) * v[2]) + Math.sin(lat) * galPole[2];
+    } else {
+      const u = rand() * 2 - 1;
+      const phi = rand() * Math.PI * 2;
+      const s = Math.sqrt(1 - u * u);
+      x = s * Math.cos(phi);
+      y = u;
+      z = s * Math.sin(phi);
+    }
+
+    const radius = rand() < 0.18 ? 7.5 + rand() * 12.0 : 20.0 + rand() * 26.0;
+    const uLum = Math.max(0.008, rand());
+    const giant = rand() > 0.962;
+    const size = Math.min(4.2, 0.95 + Math.pow(uLum, -0.34) * (giant ? 0.62 : 0.40));
+
+    let temp = 3400 + Math.pow(rand(), 2.1) * 15000;
+    if (giant) temp = 3000 + rand() * 1500;
+    const bb = blackbodyRGB(temp);
+    const sat = Math.min(1, 0.30 + (size - 0.95) * 0.28);
+    const bright = Math.min(1.65, 0.42 + Math.pow(size / 2.6, 1.35));
+
+    const o = i * 8;
+    starData[o]     = x * radius;
+    starData[o + 1] = y * radius;
+    starData[o + 2] = z * radius;
+    starData[o + 3] = size;
+    starData[o + 4] = (1 + (bb[0] - 1) * sat) * bright;
+    starData[o + 5] = (1 + (bb[1] - 1) * sat) * bright;
+    starData[o + 6] = (1 + (bb[2] - 1) * sat) * bright;
+    starData[o + 7] = rand();
+  }
+
+  const starsBuf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, starsBuf);
+  gl.bufferData(gl.ARRAY_BUFFER, starData, gl.STATIC_DRAW);
+
+  function sub3(a, b) { return [a[0] - b[0], a[1] - b[1], a[2] - b[2]]; }
+  function add3(a, b) { return [a[0] + b[0], a[1] + b[1], a[2] + b[2]]; }
+  function scale3(a, s) { return [a[0] * s, a[1] * s, a[2] * s]; }
+  function dot3(a, b) { return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; }
+  function cross3(a, b) {
+    return [
+      a[1] * b[2] - a[2] * b[1],
+      a[2] * b[0] - a[0] * b[2],
+      a[0] * b[1] - a[1] * b[0]
+    ];
+  }
+  function norm3(a) {
+    const l = Math.hypot(a[0], a[1], a[2]) || 1;
+    return [a[0] / l, a[1] / l, a[2] / l];
+  }
+
+  function mat4Perspective(fovRad, aspect, near, far) {
+    const f = 1 / Math.tan(fovRad * 0.5);
+    const nf = 1 / (near - far);
+    return new Float32Array([
+      f / aspect, 0, 0, 0,
+      0, f, 0, 0,
+      0, 0, (far + near) * nf, -1,
+      0, 0, 2 * far * near * nf, 0
+    ]);
+  }
+
+  function buildCameraBasis(eye, target) {
+    const fwd = norm3(sub3(target, eye));
+    const right = norm3(cross3(fwd, [0, 1, 0]));
+    const up = cross3(right, fwd);
+    const view = new Float32Array([
+      right[0], up[0], -fwd[0], 0,
+      right[1], up[1], -fwd[1], 0,
+      right[2], up[2], -fwd[2], 0,
+      -dot3(right, eye), -dot3(up, eye), dot3(fwd, eye), 1
+    ]);
+    const rot3 = new Float32Array([
+      right[0], right[1], right[2],
+      up[0], up[1], up[2],
+      -fwd[0], -fwd[1], -fwd[2]
+    ]);
+    return { view, rot3, right, up, fwd };
+  }
+
+  function mulMat4(a, b) {
+    const out = new Float32Array(16);
+    for (let c = 0; c < 4; c++) {
+      for (let r = 0; r < 4; r++) {
+        out[c * 4 + r] =
+          a[0 * 4 + r] * b[c * 4 + 0] +
+          a[1 * 4 + r] * b[c * 4 + 1] +
+          a[2 * 4 + r] * b[c * 4 + 2] +
+          a[3 * 4 + r] * b[c * 4 + 3];
+      }
+    }
+    return out;
+  }
+
+  function projectToScreen(pv, pos, w, h) {
+    const x = pv[0] * pos[0] + pv[4] * pos[1] + pv[8] * pos[2] + pv[12];
+    const y = pv[1] * pos[0] + pv[5] * pos[1] + pv[9] * pos[2] + pv[13];
+    const cw = pv[3] * pos[0] + pv[7] * pos[1] + pv[11] * pos[2] + pv[15];
+    if (cw <= 0.01) return { x: -999, y: -999, visible: false };
+    return {
+      x: (x / cw * 0.5 + 0.5) * w,
+      y: (0.5 - y / cw * 0.5) * h,
+      visible: true
     };
-    el.textContent = '0';
-    setTimeout(() => requestAnimationFrame(step), 500);
+  }
+
+  let soundOn = true;
+  let audioCtx = null;
+  let vibePlaying = false;
+  let vibeTimer = null;
+  let vibeStep = 0;
+
+  function ensureAudio() {
+    if (!audioCtx && (window.AudioContext || window.webkitAudioContext)) {
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+  }
+
+  function playChime(freq, delay = 0, vol = 0.06) {
+    if (!soundOn) return;
+    try {
+      ensureAudio();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime + delay;
+      const osc1 = audioCtx.createOscillator();
+      const osc2 = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      const g2 = audioCtx.createGain();
+      osc1.type = 'sine';
+      osc1.frequency.setValueAtTime(freq, now);
+      osc2.type = 'triangle';
+      osc2.frequency.setValueAtTime(freq * 2, now);
+      g2.gain.setValueAtTime(0.14, now);
+
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(vol, now + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.0);
+
+      osc1.connect(gain);
+      osc2.connect(g2);
+      g2.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc1.start(now);
+      osc2.start(now);
+      osc1.stop(now + 2.1);
+      osc2.stop(now + 2.1);
+    } catch (_) {}
+  }
+
+  function playTick(freq = 820, vol = 0.025) {
+    if (!soundOn) return;
+    try {
+      ensureAudio();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const g = audioCtx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, now);
+      g.gain.setValueAtTime(vol, now);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + 0.045);
+      osc.connect(g);
+      g.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + 0.05);
+    } catch (_) {}
+  }
+
+  function playDawnChord() {
+    [261.63, 329.63, 392.0, 493.88, 587.33, 659.25].forEach((n, idx) => playChime(n, idx * 0.12, 0.052));
+  }
+
+  const PAD_CHORDS = [
+    { name: 'Ночная нежность', sub: 'Cmaj9 · мягкий пэд', freqs: [261.63, 329.63, 392.00, 493.88, 587.33] },
+    { name: 'Когда улыбаешься', sub: 'Fmaj9 · тёплый свет', freqs: [174.61, 220.00, 261.63, 329.63, 392.00] },
+    { name: 'Когда скучаю', sub: 'Am9 · тихая грусть', freqs: [220.00, 261.63, 329.63, 392.00, 493.88] },
+    { name: 'Мы вдвоём', sub: 'G6/9 · космос рядом', freqs: [196.00, 246.94, 329.63, 392.00, 440.00] }
+  ];
+
+  function playWarmChord(freqs, dur = 3.2) {
+    if (!soundOn) return;
+    try {
+      ensureAudio();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = 'lowpass';
+      filter.frequency.setValueAtTime(1250, now);
+      filter.frequency.exponentialRampToValueAtTime(480, now + dur);
+      filter.connect(audioCtx.destination);
+
+      freqs.forEach((f, idx) => {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.type = idx === 0 ? 'sine' : 'triangle';
+        osc.frequency.setValueAtTime(f, now + idx * 0.055);
+        g.gain.setValueAtTime(0.0001, now + idx * 0.055);
+        g.gain.exponentialRampToValueAtTime(idx === 0 ? 0.036 : 0.02, now + idx * 0.055 + 0.12);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+        osc.connect(g);
+        g.connect(filter);
+        osc.start(now + idx * 0.055);
+        osc.stop(now + dur + 0.1);
+      });
+    } catch (_) {}
+  }
+
+  function syncVibeUi() {
+    const pill = document.getElementById('loopStopPill');
+    if (pill) pill.classList.toggle('show', vibePlaying);
+    const bar = document.getElementById('vibeBar');
+    const btn = document.getElementById('vibeToggle');
+    if (bar && btn) {
+      bar.classList.toggle('playing', vibePlaying);
+      btn.textContent = vibePlaying ? '❚❚ Выключить фоновый луп' : '▶ Включить фоновый луп';
+    }
+  }
+
+  function startVibeLoop() {
+    if (vibePlaying) return;
+    vibePlaying = true;
+    syncVibeUi();
+    ensureAudio();
+    const step = () => {
+      if (!vibePlaying) return;
+      playWarmChord(PAD_CHORDS[vibeStep % PAD_CHORDS.length].freqs, 3.3);
+      vibeStep++;
+      vibeTimer = setTimeout(step, 3000);
+    };
+    step();
+  }
+
+  function stopVibeLoop() {
+    vibePlaying = false;
+    clearTimeout(vibeTimer);
+    syncVibeUi();
+  }
+
+  function spawnFloatFx(x, y, text) {
+    const el = document.createElement('span');
+    el.className = 'float-fx';
+    el.textContent = text;
+    el.style.left = x + 'px';
+    el.style.top = y + 'px';
+    el.style.setProperty('--dx', (Math.random() * 56 - 28).toFixed(0) + 'px');
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 1250);
+  }
+
+  let W = 0, H = 0, DPR = 1;
+  const FOV_RAD = 50 * Math.PI / 180;
+  const TAN_HALF_FOV = Math.tan(FOV_RAD * 0.5);
+
+  function baseCamZ() {
+    // на узких экранах Android отодвигаем камеру, чтобы боковые звёзды не упирались в края
+    const aspect = W / Math.max(H, 1);
+    return Math.max(4.65, 2.08 / (TAN_HALF_FOV * Math.max(aspect, 0.38)));
+  }
+
+  let started = false;
+  let activeId = null;
+  let hoverId = null;
+  let unlockedCount = 1;
+  let constellationClosed = false;
+  let growingEdge = null;
+  const visited = new Set();
+  const starUnlockedAnim = MONTHS.map((_, i) => (i === 0 ? 1 : 0));
+  const starLitAnim = MONTHS.map(() => 0);
+  const starFlash = MONTHS.map(() => 0);
+  const starFocusAnim = MONTHS.map(() => 0);
+  const edgeProgAnim = EDGES.map(() => 0);
+
+  let dawnVal = 0;
+  let dawnTarget = 0;
+  let dimVal = 0;
+  let completeVal = 0;
+  let tabHidden = false;
+
+  let ecgRaf = null;
+  let pulseBpm = 74;
+  let pulseTargetBpm = 74;
+  let pulseMsg = 'нажми, как ты меня называешь';
+  let slotSpinning = false;
+  let slotSpins = 0;
+  let scratchDone = false;
+  let wishCount = 0;
+  let catPets = 0;
+
+  let lastBasis = null;
+  let lastFinalEye = [0, 0, 6];
+
+  const cam = {
+    eye: [0, -0.06, 8.2],
+    target: [0, 0.02, 0],
+    tEye: [0, -0.04, 5.2],
+    tTarget: [0, 0.02, 0]
+  };
+
+  const orbit = { yaw: 0, pitch: 0, tYaw: 0, tPitch: 0, dragging: false, moved: false, sx: 0, sy: 0 };
+
+  const meteors = [];
+  function spawnMeteor() {
+    const side = rand() < 0.5 ? -1 : 1;
+    const start = [side * (3.5 + rand() * 5.0), 2.5 + rand() * 3.0, -7.0 - rand() * 6.0];
+    const dir = norm3([-side * (0.7 + rand() * 0.5), -(0.45 + rand() * 0.4), (rand() - 0.5) * 0.2]);
+    meteors.push({ start, dir, len: 1.5 + rand() * 1.3, speed: 9.5 + rand() * 5.0, life: 0, maxLife: 0.72 + rand() * 0.42, width: 0.02, gold: 0 });
+  }
+
+  function spawnWishMeteor() {
+    if (!lastBasis) { spawnMeteor(); return; }
+    const dist = 4.6;
+    const start = add3(
+      add3(lastFinalEye, scale3(lastBasis.fwd, dist)),
+      add3(scale3(lastBasis.right, -2.5), scale3(lastBasis.up, 1.35))
+    );
+    const end = add3(
+      add3(lastFinalEye, scale3(lastBasis.fwd, dist)),
+      add3(scale3(lastBasis.right, 2.7), scale3(lastBasis.up, 0.25))
+    );
+    const dir = norm3(sub3(end, start));
+    meteors.push({ start, dir, len: 1.35, speed: 5.2, life: 0, maxLife: 1.08, width: 0.048, gold: 1 });
+  }
+
+  const hud = document.getElementById('hud');
+  const introEl = document.getElementById('intro');
+  const skyHint = document.getElementById('skyHint');
+  const hintText = document.getElementById('hintText');
+  const dawnBtn = document.getElementById('dawnBtn');
+  const sheet = document.getElementById('sheet');
+  const sheetInner = document.getElementById('sheetInner');
+  const sheetMeta = document.getElementById('sheetMeta');
+  const sheetTitle = document.getElementById('sheetTitle');
+  const sheetBody = document.getElementById('sheetBody');
+  const sheetWidget = document.getElementById('sheetWidget');
+  const nextStarBtn = document.getElementById('nextStarBtn');
+  const letterModal = document.getElementById('letterModal');
+  const starDotsEl = document.getElementById('starDots');
+  const labelsLayer = document.getElementById('labelsLayer');
+
+  const starDots = MONTHS.map(() => {
+    const d = document.createElement('span');
+    d.className = 'star-dot';
+    starDotsEl.appendChild(d);
+    return d;
   });
-}
 
-function go(i) {
-  i = Math.max(0, Math.min(slides.length - 1, i));
-  slides[cur].classList.remove('on');
-  cur = i;
-  // пересоздаём класс через кадр, иначе при возврате на тот же слайд анимации не перезапускаются
-  requestAnimationFrame(() => {
-    slides[cur].classList.add('on');
-    countUp(slides[cur]);
+  const labelEls = MONTHS.map(m => {
+    const el = document.createElement('div');
+    el.className = 'star-label';
+    el.innerHTML = `<span class="date">${m.label}</span>`;
+    labelsLayer.appendChild(el);
+    return el;
   });
-  bars.forEach((b, k) => { b.classList.toggle('done', k < cur); b.classList.toggle('cur', k === cur); });
-  // через visibility: opacity перебивает анимация пульсации
-  hint.style.visibility = cur < 2 ? 'visible' : 'hidden';
-}
 
-function heart(x, y) {
-  const h = document.createElement('span');
-  h.className = 'heart';
-  h.textContent = ['🤍', '💗', '💕', '💖'][Math.floor(Math.random() * 4)];
-  h.style.left = (x - 13) + 'px'; h.style.top = (y - 13) + 'px';
-  h.style.setProperty('--dx', (Math.random() * 60 - 30) + 'px');
-  document.body.appendChild(h);
-  setTimeout(() => h.remove(), 1300);
-}
+  const screenStars = MONTHS.map(() => ({ x: -999, y: -999, visible: false }));
 
-let sx = 0, sy = 0, swiped = false;
-document.addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; swiped = false; }, { passive: true });
-document.addEventListener('touchend', e => {
-  const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) { swiped = true; go(cur + (dx < 0 ? 1 : -1)); }
-}, { passive: true });
+  function updateHudState() {
+    starDots.forEach((d, i) => d.classList.toggle('lit', visited.has(i)));
+    labelEls.forEach((el, i) => el.classList.toggle('lit', visited.has(i)));
+    if (constellationClosed) {
+      hintText.textContent = 'Созвездие зажжено ✦';
+      dawnBtn.classList.add('show');
+    } else if (growingEdge) {
+      hintText.textContent = 'Звёздный свет тянется дальше ✦';
+    } else if (visited.size === 0) {
+      hintText.textContent = 'Нажми на первую звезду · небо можно вращать пальцем';
+    } else {
+      const nextIdx = Math.min(unlockedCount - 1, MONTHS.length - 1);
+      hintText.textContent = `Зажги звезду ${nextIdx + 1} из ${MONTHS.length} · «${MONTHS[nextIdx].label}»`;
+    }
+  }
 
-document.addEventListener('click', e => {
-  if (e.target.closest('a,button')) return;
-  if (swiped) { swiped = false; return; }
-  heart(e.clientX, e.clientY);
-  go(cur + (e.clientX < window.innerWidth * 0.3 ? -1 : 1));
-});
-document.addEventListener('keydown', e => {
-  if (e.key === 'ArrowRight' || e.key === ' ') go(cur + 1);
-  if (e.key === 'ArrowLeft') go(cur - 1);
-});
-document.getElementById('again').addEventListener('click', () => go(0));
+  function updateCameraTargets() {
+    const bz = baseCamZ();
+    if (!started) {
+      cam.tEye = [0, -0.06, bz * 1.15];
+      cam.tTarget = [0, 0.04, 0];
+      return;
+    }
+    if (activeId !== null) {
+      const sp = MONTHS[activeId].pos;
+      const narrow = W < 560;
+      const focusDist = narrow ? 2.65 : 2.25;
+      const yShift = narrow ? 0.58 : 0.45;
+      const sideX = sp[0] * 0.2;
+      cam.tTarget = [sp[0], sp[1] - yShift, sp[2]];
+      cam.tEye = [sp[0] + sideX, sp[1] - yShift * 0.52, sp[2] + focusDist];
+    } else {
+      cam.tTarget = [0, 0.0, 0];
+      cam.tEye = [0, -0.06, bz];
+    }
+  }
 
-go(0);
+  function stopEcg() {
+    if (ecgRaf) { cancelAnimationFrame(ecgRaf); ecgRaf = null; }
+  }
+
+  function renderWidget(type) {
+    stopEcg();
+
+    if (type === 'pads') {
+      sheetWidget.innerHTML = `
+        <div class="pads-grid">
+          ${PAD_CHORDS.map((c, idx) => `
+            <button class="pad-btn" data-pad="${idx}">
+              <b>${c.name}</b>
+              <span>${c.sub}</span>
+            </button>
+          `).join('')}
+        </div>
+        <div class="vibe-bar ${vibePlaying ? 'playing' : ''}" id="vibeBar">
+          <button class="vibe-toggle" id="vibeToggle">${vibePlaying ? '❚❚ Выключить фоновый луп' : '▶ Включить фоновый луп'}</button>
+          <div class="eq-bars"><i></i><i></i><i></i><i></i></div>
+        </div>
+      `;
+      sheetWidget.querySelectorAll('[data-pad]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const idx = Number(btn.dataset.pad);
+          if (!soundOn) soundBtn.click();
+          playWarmChord(PAD_CHORDS[idx].freqs, 2.8);
+          btn.classList.add('hit');
+          setTimeout(() => btn.classList.remove('hit'), 320);
+          if (navigator.vibrate) navigator.vibrate(14);
+          const rect = btn.getBoundingClientRect();
+          spawnFloatFx(rect.left + rect.width * 0.5, rect.top, '♪ ✦');
+        });
+      });
+      document.getElementById('vibeToggle').addEventListener('click', () => {
+        if (vibePlaying) {
+          stopVibeLoop();
+        } else {
+          if (!soundOn) soundBtn.click();
+          startVibeLoop();
+        }
+      });
+      return;
+    }
+
+    if (type === 'pulse') {
+      sheetWidget.innerHTML = `
+        <div class="pulse-box">
+          <div class="pulse-head">
+            <div class="pulse-bpm"><span id="bpmNum">${Math.round(pulseBpm)}</span><small>уд/мин</small></div>
+            <div class="pulse-status" id="pulseStatus">${pulseMsg}</div>
+          </div>
+          <canvas id="ecgCanvas"></canvas>
+          <div class="nick-grid">
+            ${Object.keys(NICK_REACTIONS).map(n => `<button class="nick-chip" data-nick="${n}">${n}</button>`).join('')}
+          </div>
+        </div>
+      `;
+
+      const ecg = document.getElementById('ecgCanvas');
+      const ectx = ecg.getContext('2d');
+      const bpmNum = document.getElementById('bpmNum');
+      const pulseStatus = document.getElementById('pulseStatus');
+
+      let ecgW = 0, ecgH = 54, ecgPhase = 0;
+      const samples = new Array(140).fill(0);
+
+      function sizeEcg() {
+        const rect = ecg.getBoundingClientRect();
+        ecgW = Math.max(200, Math.round(rect.width));
+        ecg.width = Math.round(ecgW * Math.min(DPR, 2));
+        ecg.height = Math.round(ecgH * Math.min(DPR, 2));
+        ectx.setTransform(Math.min(DPR, 2), 0, 0, Math.min(DPR, 2), 0, 0);
+      }
+      sizeEcg();
+
+      let lastEcg = performance.now();
+      function drawEcg(now) {
+        const dt = Math.min(0.05, (now - lastEcg) / 1000);
+        lastEcg = now;
+
+        pulseTargetBpm = Math.max(74, pulseTargetBpm - dt * 5.2);
+        pulseBpm += (pulseTargetBpm - pulseBpm) * (1 - Math.exp(-5.5 * dt));
+        bpmNum.textContent = Math.round(pulseBpm);
+
+        const freq = pulseBpm / 60;
+        ecgPhase = (ecgPhase + dt * freq) % 1;
+        let v = 0;
+        if (ecgPhase > 0.08 && ecgPhase < 0.16) v = 0.18 * Math.sin(((ecgPhase - 0.08) / 0.08) * Math.PI);
+        else if (ecgPhase >= 0.20 && ecgPhase < 0.23) v = -0.22;
+        else if (ecgPhase >= 0.23 && ecgPhase < 0.27) v = 1.0 * Math.sin(((ecgPhase - 0.23) / 0.04) * Math.PI);
+        else if (ecgPhase >= 0.27 && ecgPhase < 0.30) v = -0.34;
+        else if (ecgPhase >= 0.38 && ecgPhase < 0.52) v = 0.28 * Math.sin(((ecgPhase - 0.38) / 0.14) * Math.PI);
+
+        samples.push(v);
+        if (samples.length > 140) samples.shift();
+
+        ectx.clearRect(0, 0, ecgW, ecgH);
+        ectx.strokeStyle = 'rgba(255, 236, 206, 0.07)';
+        ectx.lineWidth = 1;
+        ectx.beginPath();
+        ectx.moveTo(0, ecgH * 0.62);
+        ectx.lineTo(ecgW, ecgH * 0.62);
+        ectx.stroke();
+
+        const grad = ectx.createLinearGradient(0, 0, ecgW, 0);
+        grad.addColorStop(0, 'rgba(243, 176, 184, 0.08)');
+        grad.addColorStop(0.7, 'rgba(255, 160, 176, 0.85)');
+        grad.addColorStop(1, '#ffd9a0');
+        ectx.strokeStyle = grad;
+        ectx.lineWidth = 2;
+        ectx.lineJoin = 'round';
+        ectx.beginPath();
+        for (let i = 0; i < samples.length; i++) {
+          const x = (i / (samples.length - 1)) * ecgW;
+          const y = ecgH * 0.62 - samples[i] * (ecgH * 0.48);
+          if (i === 0) ectx.moveTo(x, y);
+          else ectx.lineTo(x, y);
+        }
+        ectx.stroke();
+
+        const lastY = ecgH * 0.62 - samples[samples.length - 1] * (ecgH * 0.48);
+        ectx.fillStyle = '#fff5e0';
+        ectx.beginPath();
+        ectx.arc(ecgW - 2, lastY, 2.8, 0, Math.PI * 2);
+        ectx.fill();
+
+        ecgRaf = requestAnimationFrame(drawEcg);
+      }
+      ecgRaf = requestAnimationFrame(drawEcg);
+
+      sheetWidget.querySelectorAll('[data-nick]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.nick;
+          const info = NICK_REACTIONS[key];
+          pulseTargetBpm = Math.min(148, Math.max(pulseTargetBpm + info.boost, 108));
+          pulseMsg = info.msg;
+          pulseStatus.textContent = pulseMsg;
+          if (navigator.vibrate) navigator.vibrate([24, 85, 42]);
+          playChime(587.33, 0, 0.04);
+          playChime(783.99, 0.09, 0.032);
+          const rect = btn.getBoundingClientRect();
+          spawnFloatFx(rect.left + rect.width * 0.5, rect.top, '🤍');
+        });
+      });
+      return;
+    }
+
+    if (type === 'slot') {
+      slotSpinning = false;
+      const initW = SLOT_WORDS[slotSpins % SLOT_WORDS.length];
+      sheetWidget.innerHTML = `
+        <div class="slot-box" id="slotBox">
+          <div class="reels">
+            <div class="reel"><div class="reel-strip" id="reel0"><div class="reel-item">${initW}</div></div></div>
+            <div class="reel"><div class="reel-strip" id="reel1"><div class="reel-item">${initW}</div></div></div>
+            <div class="reel"><div class="reel-strip" id="reel2"><div class="reel-item">${initW}</div></div></div>
+          </div>
+          <div class="slot-foot">
+            <div class="slot-msg" id="slotMsg">Нажми «Крутить» — испытаем удачу</div>
+            <button class="spin-btn" id="spinBtn">Крутить ✦</button>
+          </div>
+        </div>
+      `;
+
+      const slotBox = document.getElementById('slotBox');
+      const slotMsg = document.getElementById('slotMsg');
+      const spinBtn = document.getElementById('spinBtn');
+      const reels = [0, 1, 2].map(i => document.getElementById('reel' + i));
+      const ITEM_H = 46;
+
+      function pickOther(exclude) {
+        let w = SLOT_WORDS[Math.floor(Math.random() * SLOT_WORDS.length)];
+        while (w === exclude) w = SLOT_WORDS[Math.floor(Math.random() * SLOT_WORDS.length)];
+        return w;
+      }
+
+      spinBtn.addEventListener('click', () => {
+        if (slotSpinning) return;
+        slotSpinning = true;
+        spinBtn.disabled = true;
+        slotBox.classList.remove('jackpot');
+        slotMsg.textContent = 'Крутится...';
+
+        const winWord = SLOT_WORDS[slotSpins % SLOT_WORDS.length];
+        slotSpins++;
+        const oddReel = Math.floor(Math.random() * 3);
+        const decoyWord = pickOther(winWord);
+
+        const order = [0, 1, 2].filter(i => i !== oddReel);
+        order.push(oddReel);
+
+        // кладём другое слово прямо перед выигрышным, чтобы потом докрутить барабан на пол-оборота без пересборки DOM
+        const reelMeta = [0, 1, 2].map(i => {
+          const isOdd = i === oddReel;
+          const count = isOdd ? 19 : (i === order[0] ? 12 : 15);
+          const list = [];
+          for (let k = 0; k < count; k++) list.push(SLOT_WORDS[Math.floor(Math.random() * SLOT_WORDS.length)]);
+          if (isOdd) {
+            list.push(decoyWord);
+            list.push(winWord);
+          } else {
+            list.push(winWord);
+          }
+          return { el: reels[i], list, stopIdx: count, isOdd };
+        });
+
+        reelMeta.forEach(r => {
+          r.el.style.transition = 'none';
+          r.el.style.transform = 'translate3d(0, 0, 0)';
+          r.el.innerHTML = r.list.map(w => `<div class="reel-item">${w}</div>`).join('');
+        });
+        void slotBox.offsetWidth;
+
+        const durations = {};
+        durations[order[0]] = 900;
+        durations[order[1]] = 1280;
+        durations[oddReel] = 1680;
+
+        for (let t = 0; t < 11; t++) {
+          setTimeout(() => playTick(620 + t * 18, 0.018), t * 125);
+        }
+
+        reelMeta.forEach((r, idx) => {
+          const dur = durations[idx];
+          r.el.style.transition = `transform ${dur}ms cubic-bezier(0.14, 0.86, 0.22, 1)`;
+          r.el.style.transform = `translate3d(0, ${-r.stopIdx * ITEM_H}px, 0)`;
+        });
+
+        setTimeout(() => playChime(587.33, 0, 0.045), durations[order[0]]);
+        setTimeout(() => playChime(659.25, 0, 0.05), durations[order[1]]);
+
+        setTimeout(() => {
+          playTick(360, 0.035);
+          slotMsg.textContent = 'Почти... секунду 👀';
+        }, durations[oddReel]);
+
+        setTimeout(() => {
+          const odd = reelMeta[oddReel];
+          odd.el.style.transition = 'transform 480ms cubic-bezier(0.34, 1.56, 0.64, 1)';
+          odd.el.style.transform = `translate3d(0, ${-(odd.stopIdx + 1) * ITEM_H}px, 0)`;
+          playTick(920, 0.04);
+          if (navigator.vibrate) navigator.vibrate(16);
+        }, durations[oddReel] + 420);
+
+        setTimeout(() => {
+          slotBox.classList.add('jackpot');
+          slotMsg.textContent = `3× ${winWord} · джекпот 100% ✦`;
+          playChime(523.25, 0, 0.055);
+          playChime(659.25, 0.09, 0.055);
+          playChime(783.99, 0.18, 0.06);
+          playChime(1046.5, 0.28, 0.05);
+          if (navigator.vibrate) navigator.vibrate([20, 35, 20, 35, 35]);
+          const rect = slotBox.getBoundingClientRect();
+          spawnFloatFx(rect.left + rect.width * 0.3, rect.top, '✦');
+          spawnFloatFx(rect.left + rect.width * 0.7, rect.top, '🤍');
+          slotSpinning = false;
+          spinBtn.disabled = false;
+        }, durations[oddReel] + 920);
+      });
+      return;
+    }
+
+    if (type === 'scratch') {
+      sheetWidget.innerHTML = `
+        <div class="scratch-wrap" id="scratchWrap">
+          <div class="scratch-secret">
+            Тут наша загородняя вилла, перед приездом в которую мы плавали на личной яхте с нашим черненьким котенком, которому мы купили ошейник, покрытый бриллиантами. <b>Ну, пока что этого нет, но уже скора будет, ряльна)</b>
+          </div>
+          <canvas id="scratchCanvas" class="${scratchDone ? 'cleared' : ''}"></canvas>
+        </div>
+        <div class="scratch-bar">
+          <span id="scratchHint">${scratchDone ? 'Секрет открыт ✦' : 'Проведи пальцем по золотому слою'}</span>
+          <button id="scratchAllBtn" style="${scratchDone ? 'display:none' : ''}">Открыть сразу</button>
+        </div>
+      `;
+
+      const sc = document.getElementById('scratchCanvas');
+      const sHint = document.getElementById('scratchHint');
+      const scAll = document.getElementById('scratchAllBtn');
+      if (scratchDone) return;
+
+      const sctx = sc.getContext('2d');
+      let sw = 0, sh = 0, scratching = false, strokes = 0;
+
+      function initFoil() {
+        const rect = sc.getBoundingClientRect();
+        sw = Math.max(200, Math.round(rect.width));
+        sh = Math.max(120, Math.round(rect.height));
+        const scDpr = Math.min(DPR, 2);
+        sc.width = Math.round(sw * scDpr);
+        sc.height = Math.round(sh * scDpr);
+        sctx.setTransform(scDpr, 0, 0, scDpr, 0, 0);
+
+        const g = sctx.createLinearGradient(0, 0, sw, sh);
+        g.addColorStop(0, '#c89b5c');
+        g.addColorStop(0.35, '#f0ce8d');
+        g.addColorStop(0.65, '#b9884a');
+        g.addColorStop(1, '#e6be7c');
+        sctx.fillStyle = g;
+        sctx.fillRect(0, 0, sw, sh);
+
+        for (let i = 0; i < 85; i++) {
+          sctx.fillStyle = i % 2 === 0 ? 'rgba(255,250,235,0.45)' : 'rgba(90,55,20,0.22)';
+          sctx.beginPath();
+          sctx.arc(Math.random() * sw, Math.random() * sh, 0.7 + Math.random() * 1.4, 0, Math.PI * 2);
+          sctx.fill();
+        }
+
+        sctx.fillStyle = 'rgba(32, 20, 10, 0.72)';
+        sctx.font = '600 13px Manrope, sans-serif';
+        sctx.textAlign = 'center';
+        sctx.textBaseline = 'middle';
+        sctx.fillText('✦  Сотри пальцем  ✦', sw * 0.5, sh * 0.5);
+      }
+      requestAnimationFrame(initFoil);
+
+      function finishScratch() {
+        if (scratchDone) return;
+        scratchDone = true;
+        sc.classList.add('cleared');
+        sHint.textContent = 'Секрет открыт ✦';
+        scAll.style.display = 'none';
+        playChime(659.25, 0, 0.05);
+        playChime(880.0, 0.1, 0.05);
+        if (navigator.vibrate) navigator.vibrate(22);
+      }
+
+      function eraseAt(clientX, clientY) {
+        const rect = sc.getBoundingClientRect();
+        const x = clientX - rect.left;
+        const y = clientY - rect.top;
+        sctx.globalCompositeOperation = 'destination-out';
+        sctx.beginPath();
+        sctx.arc(x, y, 22, 0, Math.PI * 2);
+        sctx.fill();
+        strokes++;
+        if (strokes % 6 === 0) {
+          playTick(980 + Math.random() * 260, 0.012);
+          if (navigator.vibrate) navigator.vibrate(6);
+        }
+        if (strokes > 24 && strokes % 10 === 0) {
+          const data = sctx.getImageData(0, 0, sc.width, sc.height).data;
+          let clear = 0, total = 0;
+          for (let i = 3; i < data.length; i += 64) {
+            total++;
+            if (data[i] < 128) clear++;
+          }
+          if (clear / total > 0.42) finishScratch();
+        }
+      }
+
+      sc.addEventListener('pointerdown', (e) => {
+        e.stopPropagation();
+        scratching = true;
+        sc.setPointerCapture(e.pointerId);
+        eraseAt(e.clientX, e.clientY);
+      });
+      sc.addEventListener('pointermove', (e) => {
+        if (!scratching) return;
+        e.stopPropagation();
+        eraseAt(e.clientX, e.clientY);
+      });
+      sc.addEventListener('pointerup', () => { scratching = false; });
+      sc.addEventListener('pointercancel', () => { scratching = false; });
+      scAll.addEventListener('click', finishScratch);
+      return;
+    }
+
+    if (type === 'wish') {
+      sheetWidget.innerHTML = `
+        <div class="wish-box">
+          <div class="year-cd" id="yearCd">…</div>
+          <div class="year-cd-sub">осталось до нашего первого года · 11 июня 2027</div>
+          <button class="wish-btn" id="wishBtn">Запустить падающую звезду ✦</button>
+          <div class="wish-note" id="wishNote">${wishCount > 0 ? 'Желание улетело в небо ✦ обязательно сбудется' : 'смотри на небо над карточкой)'}</div>
+        </div>
+      `;
+      updateYearCd();
+      document.getElementById('wishBtn').addEventListener('click', () => {
+        wishCount++;
+        spawnWishMeteor();
+        document.getElementById('wishNote').textContent = wishCount === 1
+          ? 'Желание улетело в космос ✦ обязательно сбудется'
+          : `Запущено желаний: ${wishCount} ✦ небо всё слышит`;
+        [659.25, 783.99, 987.77, 1318.5].forEach((f, idx) => playChime(f, idx * 0.08, 0.045));
+        if (navigator.vibrate) navigator.vibrate([16, 40, 22]);
+      });
+      return;
+    }
+
+    if (type === 'cat') {
+      sheetWidget.innerHTML = `
+        <div class="cat-stage" id="catStage" role="button" tabindex="0" aria-label="Погладить котика">
+          <div class="cat-avatar" id="catAvatar">
+            <img src="./cat.webp" alt="Наш плюшевый котик" loading="eager">
+          </div>
+          <div class="cat-info">
+            <b>Погладь котика</b>
+            <span>Тот самый плюшевый котик, который спит рядом с тобой и греет тебя ночью 🤍</span>
+            <div class="cat-mood" id="catMood">${catPets > 0 ? CAT_MOODS[(catPets - 1) % CAT_MOODS.length] : 'нажми на него, чтобы замурчал ✦'}</div>
+          </div>
+        </div>
+      `;
+      document.getElementById('catStage').addEventListener('click', () => {
+        catPets++;
+        const stage = document.getElementById('catStage');
+        stage.classList.remove('purr');
+        void stage.offsetWidth;
+        stage.classList.add('purr');
+        setTimeout(() => stage.classList.remove('purr'), 280);
+        document.getElementById('catMood').textContent = CAT_MOODS[(catPets - 1) % CAT_MOODS.length];
+        const rect = stage.getBoundingClientRect();
+        spawnFloatFx(rect.left + 44, rect.top + 8, ['мурр 🤍', 'zZz ✦', '🤍'][catPets % 3]);
+        playChime(523.25 + (catPets % 4) * 55, 0, 0.042);
+        if (navigator.vibrate) navigator.vibrate([15, 38, 18, 38, 14]);
+      });
+      return;
+    }
+
+    sheetWidget.innerHTML = '';
+  }
+
+  let swapTimer = null;
+  let seqTimer = null;
+
+  function populateSheet(m) {
+    sheetMeta.textContent = m.meta;
+    sheetTitle.textContent = m.title;
+    sheetBody.innerHTML = m.body;
+    renderWidget(m.widget);
+    sheet.scrollTop = 0;
+
+    if (m.id < MONTHS.length - 1) {
+      nextStarBtn.textContent = 'Следующая звезда';
+      nextStarBtn.dataset.mode = 'next';
+      nextStarBtn.dataset.target = String(m.id + 1);
+    } else {
+      nextStarBtn.textContent = constellationClosed ? 'К созвездию ✦' : 'Замкнуть созвездие ✦';
+      nextStarBtn.dataset.mode = 'finish';
+    }
+  }
+
+  function openStar(id) {
+    if (id >= unlockedCount || growingEdge) return;
+    clearTimeout(seqTimer);
+    const wasOpen = activeId !== null && activeId !== id;
+    activeId = id;
+    const isFirstVisit = !visited.has(id);
+    visited.add(id);
+    if (isFirstVisit) starFlash[id] = 0.7;
+    orbit.tYaw = 0;
+    orbit.tPitch = 0;
+    updateHudState();
+    updateCameraTargets();
+    playChime(MONTHS[id].note);
+    if (navigator.vibrate) navigator.vibrate(14);
+
+    if (wasOpen) {
+      clearTimeout(swapTimer);
+      sheetInner.classList.add('swapping');
+      swapTimer = setTimeout(() => {
+        populateSheet(MONTHS[id]);
+        sheetInner.classList.remove('swapping');
+      }, 160);
+    } else {
+      populateSheet(MONTHS[id]);
+      sheet.classList.add('open');
+    }
+    skyHint.classList.add('hidden');
+  }
+
+  function growLineToNext(fromId, autoOpen) {
+    const edgeIdx = fromId;
+    const targetStar = (fromId + 1) % MONTHS.length;
+    const isClosing = fromId === MONTHS.length - 1;
+
+    if (!isClosing && targetStar < unlockedCount && edgeProgAnim[edgeIdx] >= 0.99) {
+      if (autoOpen) openStar(targetStar);
+      return;
+    }
+    if (isClosing && constellationClosed) {
+      closeStar(false);
+      return;
+    }
+
+    activeId = null;
+    stopEcg();
+    clearTimeout(seqTimer);
+    sheet.classList.remove('open');
+    updateCameraTargets();
+    skyHint.classList.remove('hidden');
+
+    growingEdge = { edgeIdx, targetStar, isClosing, autoOpen, delay: 0.24 };
+    updateHudState();
+  }
+
+  function closeStar(triggerGrow = true) {
+    if (activeId === null) return;
+    const closedId = activeId;
+    activeId = null;
+    stopEcg();
+    updateCameraTargets();
+    sheet.classList.remove('open');
+
+    if (triggerGrow) {
+      if (closedId === unlockedCount - 1 && unlockedCount < MONTHS.length && edgeProgAnim[closedId] < 0.99) {
+        growLineToNext(closedId, false);
+        return;
+      }
+      if (closedId === MONTHS.length - 1 && !constellationClosed) {
+        growLineToNext(closedId, false);
+        return;
+      }
+    }
+
+    if (started && !letterModal.classList.contains('open')) {
+      skyHint.classList.remove('hidden');
+    }
+  }
+
+  function triggerDawn() {
+    closeStar(false);
+    dawnTarget = 1;
+    playDawnChord();
+    skyHint.classList.add('hidden');
+    setTimeout(() => {
+      letterModal.classList.add('open');
+      hud.classList.add('modal-hide');
+    }, 1350);
+  }
+
+  document.getElementById('startBtn').addEventListener('click', () => {
+    started = true;
+    ensureAudio();
+    playChime(523.25, 0, 0.055);
+    playChime(659.25, 0.14, 0.048);
+    introEl.classList.add('gone');
+    hud.classList.add('show');
+    skyHint.classList.remove('hidden');
+    updateCameraTargets();
+  });
+
+  document.getElementById('sheetClose').addEventListener('click', () => closeStar(true));
+  document.getElementById('backSkyBtn').addEventListener('click', () => closeStar(true));
+
+  nextStarBtn.addEventListener('click', () => {
+    if (activeId === null) return;
+    if (nextStarBtn.dataset.mode === 'finish') {
+      growLineToNext(MONTHS.length - 1, false);
+      return;
+    }
+    const targetId = Number(nextStarBtn.dataset.target);
+    if (targetId >= unlockedCount) {
+      growLineToNext(activeId, true);
+    } else {
+      openStar(targetId);
+    }
+  });
+
+  dawnBtn.addEventListener('click', triggerDawn);
+
+  document.getElementById('returnStarsBtn').addEventListener('click', () => {
+    letterModal.classList.remove('open');
+    hud.classList.remove('modal-hide');
+    skyHint.classList.remove('hidden');
+  });
+
+  document.getElementById('loopStopPill').addEventListener('click', () => {
+    stopVibeLoop();
+    if (navigator.vibrate) navigator.vibrate(12);
+  });
+
+  const soundBtn = document.getElementById('soundBtn');
+  const soundIcon = document.getElementById('soundIcon');
+  soundBtn.addEventListener('click', () => {
+    soundOn = !soundOn;
+    if (!soundOn && vibePlaying) stopVibeLoop();
+    soundIcon.innerHTML = soundOn
+      ? '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>'
+      : '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line>';
+  });
+
+  function findStarAt(x, y) {
+    const hitR = W < 600 ? 48 : 42;
+    let best = null, bestD = hitR;
+    for (let i = 0; i < MONTHS.length; i++) {
+      const sp = screenStars[i];
+      if (!sp.visible) continue;
+      const d = Math.hypot(sp.x - x, sp.y - y);
+      if (d < bestD) { bestD = d; best = i; }
+    }
+    return best;
+  }
+
+  canvas.addEventListener('pointerdown', (e) => {
+    if (!started) return;
+    orbit.dragging = true;
+    orbit.moved = false;
+    orbit.sx = e.clientX;
+    orbit.sy = e.clientY;
+    canvas.classList.add('dragging');
+  });
+
+  window.addEventListener('pointermove', (e) => {
+    if (orbit.dragging) {
+      const dx = e.clientX - orbit.sx;
+      const dy = e.clientY - orbit.sy;
+      if (Math.hypot(dx, dy) > 6) orbit.moved = true;
+      orbit.tYaw = Math.max(-0.55, Math.min(0.55, orbit.tYaw - dx * 0.0028));
+      orbit.tPitch = Math.max(-0.30, Math.min(0.34, orbit.tPitch + dy * 0.0024));
+      orbit.sx = e.clientX;
+      orbit.sy = e.clientY;
+    } else if (started && !isMobile) {
+      const h = findStarAt(e.clientX, e.clientY);
+      hoverId = (h !== null && h < unlockedCount && !growingEdge) ? h : null;
+      canvas.classList.toggle('pointer', hoverId !== null);
+    }
+  });
+
+  window.addEventListener('pointerup', (e) => {
+    if (!orbit.dragging) return;
+    orbit.dragging = false;
+    canvas.classList.remove('dragging');
+    if (orbit.moved || !started || growingEdge) return;
+
+    const hit = findStarAt(e.clientX, e.clientY);
+    if (hit !== null) {
+      if (hit < unlockedCount) {
+        openStar(hit);
+      } else {
+        const curAvail = unlockedCount - 1;
+        starFlash[curAvail] = Math.max(starFlash[curAvail], 0.55);
+        hintText.textContent = `Сначала зажги звезду «${MONTHS[curAvail].label}» ✦`;
+        if (navigator.vibrate) navigator.vibrate(10);
+      }
+    } else if (activeId !== null) {
+      closeStar(true);
+    } else if (Math.random() < 0.6) {
+      spawnMeteor();
+    }
+  });
+
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2.0);
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width = Math.round(W * DPR);
+    canvas.height = Math.round(H * DPR);
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    updateCameraTargets();
+    if (activeId === null) cam.eye[2] = cam.tEye[2];
+  }
+  window.addEventListener('resize', resize);
+  document.addEventListener('visibilitychange', () => {
+    tabHidden = document.hidden;
+    if (tabHidden && vibePlaying) stopVibeLoop();
+  });
+
+  const U_SKY = {
+    aPos: gl.getAttribLocation(skyProg, 'aPos'),
+    uSkyMap: gl.getUniformLocation(skyProg, 'uSkyMap'),
+    uCamRot: gl.getUniformLocation(skyProg, 'uCamRot'),
+    uTanHalfFov: gl.getUniformLocation(skyProg, 'uTanHalfFov'),
+    uAspect: gl.getUniformLocation(skyProg, 'uAspect'),
+    uDawn: gl.getUniformLocation(skyProg, 'uDawn'),
+    uLitRatio: gl.getUniformLocation(skyProg, 'uLitRatio'),
+    uTime: gl.getUniformLocation(skyProg, 'uTime')
+  };
+
+  const U_STARS = {
+    aPos: gl.getAttribLocation(starsProg, 'aPos'),
+    aSize: gl.getAttribLocation(starsProg, 'aSize'),
+    aColor: gl.getAttribLocation(starsProg, 'aColor'),
+    aPhase: gl.getAttribLocation(starsProg, 'aPhase'),
+    uProjView: gl.getUniformLocation(starsProg, 'uProjView'),
+    uDpr: gl.getUniformLocation(starsProg, 'uDpr'),
+    uTime: gl.getUniformLocation(starsProg, 'uTime'),
+    uDawn: gl.getUniformLocation(starsProg, 'uDawn')
+  };
+
+  const U_HERO = {
+    aQuad: gl.getAttribLocation(heroProg, 'aQuad'),
+    uProjView: gl.getUniformLocation(heroProg, 'uProjView'),
+    uStarPos: gl.getUniformLocation(heroProg, 'uStarPos'),
+    uCamRight: gl.getUniformLocation(heroProg, 'uCamRight'),
+    uCamUp: gl.getUniformLocation(heroProg, 'uCamUp'),
+    uScale: gl.getUniformLocation(heroProg, 'uScale'),
+    uTime: gl.getUniformLocation(heroProg, 'uTime'),
+    uUnlocked: gl.getUniformLocation(heroProg, 'uUnlocked'),
+    uLit: gl.getUniformLocation(heroProg, 'uLit'),
+    uFlash: gl.getUniformLocation(heroProg, 'uFlash'),
+    uFocus: gl.getUniformLocation(heroProg, 'uFocus'),
+    uPulse: gl.getUniformLocation(heroProg, 'uPulse'),
+    uDim: gl.getUniformLocation(heroProg, 'uDim'),
+    uBaseTint: gl.getUniformLocation(heroProg, 'uBaseTint'),
+    uSeed: gl.getUniformLocation(heroProg, 'uSeed')
+  };
+
+  const U_LINE = {
+    aPos: gl.getAttribLocation(lineProg, 'aPos'),
+    aUv: gl.getAttribLocation(lineProg, 'aUv'),
+    uProjView: gl.getUniformLocation(lineProg, 'uProjView'),
+    uProgress: gl.getUniformLocation(lineProg, 'uProgress'),
+    uGlow: gl.getUniformLocation(lineProg, 'uGlow'),
+    uComplete: gl.getUniformLocation(lineProg, 'uComplete'),
+    uTime: gl.getUniformLocation(lineProg, 'uTime'),
+    uDim: gl.getUniformLocation(lineProg, 'uDim')
+  };
+
+  const U_METEOR = {
+    aPos: gl.getAttribLocation(meteorProg, 'aPos'),
+    aUv: gl.getAttribLocation(meteorProg, 'aUv'),
+    uProjView: gl.getUniformLocation(meteorProg, 'uProjView'),
+    uAlpha: gl.getUniformLocation(meteorProg, 'uAlpha'),
+    uGold: gl.getUniformLocation(meteorProg, 'uGold')
+  };
+
+  const heroTints = MONTHS.map(m => blackbodyRGB(m.temp));
+  const ribbonVerts = new Float32Array(4 * 5);
+
+  function drawRibbon3D(prog, locs, pv, pA, pB, halfW, eye) {
+    const dir = norm3(sub3(pB, pA));
+    const mid = scale3(add3(pA, pB), 0.5);
+    const toCam = norm3(sub3(eye, mid));
+    const side = scale3(norm3(cross3(dir, toCam)), halfW);
+
+    ribbonVerts[0]  = pA[0] - side[0]; ribbonVerts[1]  = pA[1] - side[1]; ribbonVerts[2]  = pA[2] - side[2]; ribbonVerts[3]  = 0; ribbonVerts[4]  = 0;
+    ribbonVerts[5]  = pA[0] + side[0]; ribbonVerts[6]  = pA[1] + side[1]; ribbonVerts[7]  = pA[2] + side[2]; ribbonVerts[8]  = 0; ribbonVerts[9]  = 1;
+    ribbonVerts[10] = pB[0] - side[0]; ribbonVerts[11] = pB[1] - side[1]; ribbonVerts[12] = pB[2] - side[2]; ribbonVerts[13] = 1; ribbonVerts[14] = 0;
+    ribbonVerts[15] = pB[0] + side[0]; ribbonVerts[16] = pB[1] + side[1]; ribbonVerts[17] = pB[2] + side[2]; ribbonVerts[18] = 1; ribbonVerts[19] = 1;
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, ribbonBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, ribbonVerts, gl.DYNAMIC_DRAW);
+    gl.enableVertexAttribArray(locs.aPos);
+    gl.vertexAttribPointer(locs.aPos, 3, gl.FLOAT, false, 20, 0);
+    gl.enableVertexAttribArray(locs.aUv);
+    gl.vertexAttribPointer(locs.aUv, 2, gl.FLOAT, false, 20, 12);
+    gl.uniformMatrix4fv(locs.uProjView, false, pv);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  }
+
+  let lastNow = performance.now();
+  function render(now) {
+    requestAnimationFrame(render);
+    if (tabHidden) { lastNow = now; return; }
+
+    const dt = Math.min(0.05, (now - lastNow) / 1000);
+    lastNow = now;
+    const t = now * 0.001;
+
+    const camK = 1 - Math.exp(-3.8 * dt);
+    const orbitK = 1 - Math.exp(-5.2 * dt);
+    const returnK = 1 - Math.exp(-1.8 * dt);
+
+    if (!orbit.dragging && activeId === null) {
+      orbit.tYaw *= (1 - returnK * 0.25);
+      orbit.tPitch *= (1 - returnK * 0.25);
+    }
+    orbit.yaw += (orbit.tYaw - orbit.yaw) * orbitK;
+    orbit.pitch += (orbit.tPitch - orbit.pitch) * orbitK;
+
+    for (let k = 0; k < 3; k++) {
+      cam.eye[k] += (cam.tEye[k] - cam.eye[k]) * camK;
+      cam.target[k] += (cam.tTarget[k] - cam.target[k]) * camK;
+    }
+
+    const driftX = Math.sin(t * 0.27) * 0.065;
+    const driftY = Math.cos(t * 0.21) * 0.04;
+
+    const rel = sub3(cam.eye, cam.target);
+    const cy = Math.cos(orbit.yaw), sy = Math.sin(orbit.yaw);
+    const rx = rel[0] * cy + rel[2] * sy;
+    const rz = -rel[0] * sy + rel[2] * cy;
+    const cp = Math.cos(orbit.pitch), sp = Math.sin(orbit.pitch);
+    const ry = rel[1] * cp - rz * sp;
+    const rz2 = rel[1] * sp + rz * cp;
+
+    const finalEye = [cam.target[0] + rx + driftX, cam.target[1] + ry + driftY, cam.target[2] + rz2];
+    const aspect = W / Math.max(H, 1);
+    const proj = mat4Perspective(FOV_RAD, aspect, 0.1, 100.0);
+    const basis = buildCameraBasis(finalEye, cam.target);
+    const pv = mulMat4(proj, basis.view);
+    lastBasis = basis;
+    lastFinalEye = finalEye;
+
+    dawnVal += (dawnTarget - dawnVal) * (1 - Math.exp(-1.3 * dt));
+    dimVal += ((activeId !== null ? 1 : 0) - dimVal) * (1 - Math.exp(-5.0 * dt));
+    completeVal += ((constellationClosed ? 1 : 0) - completeVal) * (1 - Math.exp(-2.5 * dt));
+
+    if (growingEdge) {
+      if (growingEdge.delay > 0) {
+        growingEdge.delay -= dt;
+      } else {
+        const ei = growingEdge.edgeIdx;
+        edgeProgAnim[ei] = Math.min(1, edgeProgAnim[ei] + dt * 1.05);
+        if (edgeProgAnim[ei] >= 1) {
+          const g = growingEdge;
+          growingEdge = null;
+          if (g.isClosing) {
+            constellationClosed = true;
+            MONTHS.forEach((_, idx) => { starFlash[idx] = 0.85; });
+            playDawnChord();
+            if (navigator.vibrate) navigator.vibrate([20, 40, 25]);
+            updateHudState();
+          } else {
+            unlockedCount = Math.max(unlockedCount, g.targetStar + 1);
+            starFlash[g.targetStar] = 1.0;
+            playChime(MONTHS[g.targetStar].note, 0, 0.075);
+            if (navigator.vibrate) navigator.vibrate(24);
+            updateHudState();
+            if (g.autoOpen) {
+              seqTimer = setTimeout(() => openStar(g.targetStar), 520);
+            }
+          }
+        }
+      }
+    }
+
+    for (let i = 0; i < MONTHS.length; i++) {
+      const isUnlocked = i < unlockedCount ? 1 : 0;
+      starUnlockedAnim[i] += (isUnlocked - starUnlockedAnim[i]) * (1 - Math.exp(-4.2 * dt));
+      starLitAnim[i] += ((visited.has(i) ? 1 : 0) - starLitAnim[i]) * (1 - Math.exp(-3.4 * dt));
+      starFocusAnim[i] += ((activeId === i ? 1 : 0) - starFocusAnim[i]) * (1 - Math.exp(-4.5 * dt));
+      starFlash[i] = Math.max(0, starFlash[i] - dt * 1.45);
+    }
+
+    gl.disable(gl.BLEND);
+    gl.useProgram(skyProg);
+    gl.bindBuffer(gl.ARRAY_BUFFER, fsTriBuf);
+    gl.enableVertexAttribArray(U_SKY.aPos);
+    gl.vertexAttribPointer(U_SKY.aPos, 2, gl.FLOAT, false, 0, 0);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_CUBE_MAP, skyCubeTex);
+    gl.uniform1i(U_SKY.uSkyMap, 0);
+    gl.uniformMatrix3fv(U_SKY.uCamRot, false, basis.rot3);
+    gl.uniform1f(U_SKY.uTanHalfFov, TAN_HALF_FOV);
+    gl.uniform1f(U_SKY.uAspect, aspect);
+    gl.uniform1f(U_SKY.uDawn, dawnVal);
+    gl.uniform1f(U_SKY.uLitRatio, visited.size / MONTHS.length);
+    gl.uniform1f(U_SKY.uTime, t);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+
+    // screen-блендинг вместо чистого сложения: на рассвете звёзды не выгорают в белые пятна
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_COLOR);
+
+    gl.useProgram(starsProg);
+    gl.bindBuffer(gl.ARRAY_BUFFER, starsBuf);
+    gl.enableVertexAttribArray(U_STARS.aPos);
+    gl.vertexAttribPointer(U_STARS.aPos, 3, gl.FLOAT, false, 32, 0);
+    gl.enableVertexAttribArray(U_STARS.aSize);
+    gl.vertexAttribPointer(U_STARS.aSize, 1, gl.FLOAT, false, 32, 12);
+    gl.enableVertexAttribArray(U_STARS.aColor);
+    gl.vertexAttribPointer(U_STARS.aColor, 3, gl.FLOAT, false, 32, 16);
+    gl.enableVertexAttribArray(U_STARS.aPhase);
+    gl.vertexAttribPointer(U_STARS.aPhase, 1, gl.FLOAT, false, 32, 28);
+    gl.uniformMatrix4fv(U_STARS.uProjView, false, pv);
+    gl.uniform1f(U_STARS.uDpr, DPR);
+    gl.uniform1f(U_STARS.uTime, t);
+    gl.uniform1f(U_STARS.uDawn, dawnVal);
+    gl.drawArrays(gl.POINTS, 0, STAR_COUNT);
+
+    if (Math.random() < 0.004 && dawnVal < 0.65) spawnMeteor();
+    if (meteors.length > 0) {
+      gl.useProgram(meteorProg);
+      for (let i = meteors.length - 1; i >= 0; i--) {
+        const m = meteors[i];
+        m.life += dt;
+        if (m.life >= m.maxLife) { meteors.splice(i, 1); continue; }
+        const p = m.life / m.maxLife;
+        const head = add3(m.start, scale3(m.dir, m.life * m.speed));
+        const tail = add3(head, scale3(m.dir, -m.len));
+        gl.uniform1f(U_METEOR.uAlpha, Math.sin(p * Math.PI) * (m.gold ? 1.15 : 0.85));
+        gl.uniform1f(U_METEOR.uGold, m.gold || 0);
+        drawRibbon3D(meteorProg, U_METEOR, pv, tail, head, m.width || 0.02, finalEye);
+      }
+    }
+
+    gl.useProgram(lineProg);
+    gl.uniform1f(U_LINE.uComplete, completeVal);
+    gl.uniform1f(U_LINE.uTime, t);
+    gl.uniform1f(U_LINE.uDim, dimVal);
+    for (let i = 0; i < EDGES.length; i++) {
+      const [a, b] = EDGES[i];
+      const prog = edgeProgAnim[i];
+      if (prog <= 0.002) continue;
+      gl.uniform1f(U_LINE.uProgress, prog);
+      gl.uniform1f(U_LINE.uGlow, 1.0);
+      drawRibbon3D(lineProg, U_LINE, pv, MONTHS[a].pos, MONTHS[b].pos, 0.02 + prog * 0.01, finalEye);
+    }
+
+    const nextSuggested = (!constellationClosed && !growingEdge && unlockedCount <= MONTHS.length && !visited.has(unlockedCount - 1))
+      ? (unlockedCount - 1)
+      : -1;
+    gl.useProgram(heroProg);
+    gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+    gl.enableVertexAttribArray(U_HERO.aQuad);
+    gl.vertexAttribPointer(U_HERO.aQuad, 2, gl.FLOAT, false, 0, 0);
+    gl.uniformMatrix4fv(U_HERO.uProjView, false, pv);
+    gl.uniform3fv(U_HERO.uCamRight, basis.right);
+    gl.uniform3fv(U_HERO.uCamUp, basis.up);
+    gl.uniform1f(U_HERO.uTime, t);
+
+    for (let i = 0; i < MONTHS.length; i++) {
+      const m = MONTHS[i];
+      const isHover = hoverId === i ? 1 : 0;
+      const unl = starUnlockedAnim[i];
+      const lit = starLitAnim[i];
+      const foc = starFocusAnim[i];
+      const fl = starFlash[i];
+      const scale = 0.24 + unl * 0.12 + lit * 0.08 + foc * 0.24 + isHover * 0.05 + fl * 0.16;
+
+      gl.uniform3fv(U_HERO.uStarPos, m.pos);
+      gl.uniform1f(U_HERO.uScale, scale);
+      gl.uniform1f(U_HERO.uUnlocked, unl);
+      gl.uniform1f(U_HERO.uLit, lit);
+      gl.uniform1f(U_HERO.uFlash, fl);
+      gl.uniform1f(U_HERO.uFocus, foc);
+      gl.uniform1f(U_HERO.uPulse, (started && i === nextSuggested && activeId === null) ? 1 : 0);
+      gl.uniform1f(U_HERO.uDim, activeId !== null && activeId !== i ? dimVal : 0);
+      gl.uniform3fv(U_HERO.uBaseTint, heroTints[i]);
+      gl.uniform1f(U_HERO.uSeed, i * 1.37 + 0.5);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+      const sp = projectToScreen(pv, m.pos, W, H);
+      screenStars[i] = sp;
+      const lbl = labelEls[i];
+      const showLbl = sp.visible && started && !letterModal.classList.contains('open') && activeId !== i && i < unlockedCount;
+      if (showLbl) {
+        lbl.classList.add('visible');
+        lbl.classList.toggle('dimmed', activeId !== null && activeId !== i);
+        const padX = 52;
+        const lx = Math.max(padX, Math.min(W - padX, sp.x + m.labelOffset[0]));
+        const ly = sp.y + m.labelOffset[1];
+        lbl.style.transform = `translate3d(${lx.toFixed(1)}px, ${ly.toFixed(1)}px, 0) translate(-50%, -50%)`;
+      } else {
+        lbl.classList.remove('visible');
+      }
+    }
+  }
+
+  const liveTimer = document.getElementById('liveTimer');
+  const yearFill = document.getElementById('yearFill');
+  const yearPct = document.getElementById('yearPct');
+  const D = ['день', 'дня', 'дней'];
+  const pad = n => String(n).padStart(2, '0');
+  function plural(n, f) {
+    const a = Math.abs(n) % 100, b = a % 10;
+    if (a > 10 && a < 20) return f[2];
+    if (b > 1 && b < 5) return f[1];
+    if (b === 1) return f[0];
+    return f[2];
+  }
+
+  function updateYearCd() {
+    const el = document.getElementById('yearCd');
+    if (!el) return;
+    const left = Math.max(0, ONE_YEAR - Date.now());
+    const ld = Math.floor(left / 864e5);
+    const lh = Math.floor(left / 36e5) % 24;
+    const lm = Math.floor(left / 6e4) % 60;
+    const ls = Math.floor(left / 1e3) % 60;
+    el.textContent = `${ld} ${plural(ld, D)} · ${pad(lh)}:${pad(lm)}:${pad(ls)}`;
+  }
+
+  function tick() {
+    const now = Date.now();
+    const ms = Math.max(0, now - START);
+    const days = Math.floor(ms / 864e5);
+    const h = Math.floor(ms / 36e5) % 24;
+    const m = Math.floor(ms / 6e4) % 60;
+    const s = Math.floor(ms / 1e3) % 60;
+    liveTimer.textContent = `${days} ${plural(days, D)} · ${pad(h)}:${pad(m)}:${pad(s)}`;
+    const pct = Math.min(100, Math.max(0, ((now - START) / (ONE_YEAR - START)) * 100));
+    yearFill.style.width = pct.toFixed(2) + '%';
+    yearPct.textContent = `${pct.toFixed(1).replace('.', ',')}% до нашего года`;
+    updateYearCd();
+  }
+
+  resize();
+  updateHudState();
+  tick();
+  setInterval(tick, 500);
+  requestAnimationFrame(render);
+})();
 </script>
 </body>
 </html>
